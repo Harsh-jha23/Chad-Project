@@ -1,0 +1,58 @@
+# ─────────────────────────────────────────────────────────────
+# Chad. Code, docs, configs and training logs are tracked.
+# Data, model weights, and build output stay out (all on HuggingFace).
+# ─────────────────────────────────────────────────────────────
+
+# Data (private WhatsApp/Instagram chats live here). NEVER commit data/.
+data/
+
+# Model weights and large binaries (backed up on HuggingFace)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.wasm
+*.zip
+*.torrent
+*.h5
+*.zst
+
+# Derived model exports (on HuggingFace)
+export/
+
+# DPO data files (on HuggingFace: chad-dpo)
+dpo/pairs/
+dpo/prompts.jsonl
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Browser demo: keep the source, drop deps and the bundled model
+browser-chat/node_modules/
+browser-chat/dist/
+browser-chat/public/models/
+
+# Next.js product: keep the source, drop deps, build output and secrets
+app/web/node_modules/
+app/web/.next/
+app/web/out/
+app/server/node_modules/
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
