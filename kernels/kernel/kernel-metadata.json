@@ -1,0 +1,18 @@
+{
+  "id": "vermarjun/v3gpt-tpu-train",
+  "title": "v3gpt-tpu-train",
+  "code_file": "v3gpt_tpu_kernel.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "vermarjun/v3gpt-data",
+    "vermarjun/v3gpt-ckpt"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": [],
+  "machine_shape": "TpuV5E8"
+}
