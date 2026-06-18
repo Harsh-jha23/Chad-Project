@@ -1,0 +1,19 @@
+TPU up: device=xla:0 | world=8 | ordinal=0
+train=4,001,020,617 tok | val=20,217,236 tok | world=8 | 65,536 tok/step | 61,050 steps
+params: 98,913,024 total (~99M)  [pre-retie 123,489,024]
+RESUMED from /kaggle/input/v3gpt-ckpt/ckpt.pt at iter 56500 (best val 3.7770, patience 3)
+iter  56500/61050 | train 3.7314 | val 3.7845 | lr 6.74e-05 | 0.2min
+iter  57000/61050 | train 3.7318 | val 3.8026 | lr 6.59e-05 | 2.3min
+iter  57500/61050 | train 3.7302 | val 3.7875 | lr 6.45e-05 | 3.8min
+  [save ckpt.pt] wrote in 0.0s
+iter  58000/61050 | train 3.7263 | val 3.7840 | lr 6.34e-05 | 5.5min
+iter  58500/61050 | train 3.7335 | val 3.7712 | lr 6.23e-05 | 7.0min
+  [save best.pt] wrote in 0.0s
+iter  59000/61050 | train 3.7399 | val 3.7810 | lr 6.15e-05 | 8.5min
+iter  59500/61050 | train 3.7341 | val 3.7855 | lr 6.09e-05 | 10.1min
+iter  60000/61050 | train 3.7284 | val 3.7873 | lr 6.04e-05 | 11.6min
+  [save ckpt.pt] wrote in 0.0s
+iter  60500/61050 | train 3.7399 | val 3.7864 | lr 6.01e-05 | 13.1min
+iter  61000/61050 | train 3.7185 | val 3.7905 | lr 6.00e-05 | 14.5min
+  [save ckpt.pt] wrote in 0.0s
+DONE at iter 61051 | best val 3.7712 | model -> /kaggle/working/out/best.pt

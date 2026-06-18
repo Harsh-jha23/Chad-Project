@@ -1,0 +1,175 @@
+[{"stream_name":"stderr","time":15.360463677,"data":"/usr/local/lib/python3.12/site-packages/torch_xla/experimental/gru.py:113: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15.360544087,"data":"  * **h_n**: tensor of shape :math:`(D * \\text{num\\_layers}, H_{out})` or\n"}
+,{"stream_name":"stderr","time":20.693784738,"data":"/usr/local/lib/python3.12/site-packages/torch_xla/__init__.py:258: UserWarning: `tensorflow` can conflict with `torch-xla`. Prefer `tensorflow-cpu` when using PyTorch/XLA. To silence this warning, `pip uninstall -y tensorflow \u0026\u0026 pip install tensorflow-cpu`. If you are in a notebook environment such as Colab or Kaggle, restart your notebook runtime afterwards.\n"}
+,{"stream_name":"stderr","time":20.693819558,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":22.49064591,"data":"torch 2.8.0+cpu | torch_xla 2.8.0\n"}
+,{"stream_name":"stderr","time":34.474365957,"data":"/kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead\n"}
+,{"stream_name":"stderr","time":34.474395527,"data":"  device = xm.xla_device()\n"}
+,{"stream_name":"stderr","time":34.484556277,"data":"/kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead\n"}
+,{"stream_name":"stderr","time":34.484584288,"data":"  device = xm.xla_device()\n"}
+,{"stream_name":"stdout","time":34.488297568,"data":"TPU up: device=xla:0 | world=8 | ordinal=0\n"}
+,{"stream_name":"stdout","time":34.496437408,"data":"train=4,001,020,617 tok | val=20,217,236 tok | world=8 | 65,536 tok/step | 61,050 steps\n"}
+,{"stream_name":"stderr","time":34.530766,"data":"/kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead\n"}
+,{"stream_name":"stderr","time":34.53080379,"data":"  device = xm.xla_device()\n"}
+,{"stream_name":"stderr","time":34.541732131,"data":"/kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead\n"}
+,{"stream_name":"stderr","time":34.541768491,"data":"  device = xm.xla_device()\n"}
+,{"stream_name":"stderr","time":34.554482812,"data":"/kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead\n"}
+,{"stream_name":"stderr","time":34.554513561,"data":"  device = xm.xla_device()\n"}
+,{"stream_name":"stderr","time":34.577543893,"data":"/kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead\n"}
+,{"stream_name":"stderr","time":34.577574013,"data":"  device = xm.xla_device()\n"}
+,{"stream_name":"stderr","time":34.580128993,"data":"/kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead\n"}
+,{"stream_name":"stderr","time":34.580162453,"data":"  device = xm.xla_device()\n"}
+,{"stream_name":"stderr","time":34.622066715,"data":"/kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead\n"}
+,{"stream_name":"stderr","time":34.622104185,"data":"  device = xm.xla_device()\n"}
+,{"stream_name":"stderr","time":42.30091675,"data":"/kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":42.30094657,"data":"  xm.mark_step()                            # cut the graph each iter (no unbounded growth)\n"}
+,{"stream_name":"stdout","time":42.422514197,"data":"params: 98,913,024 total (~99M)  [pre-retie 123,489,024]\n"}
+,{"stream_name":"stderr","time":42.536472983,"data":"/kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":42.536512293,"data":"  xm.mark_step()                            # cut the graph each iter (no unbounded growth)\n"}
+,{"stream_name":"stderr","time":42.681557081,"data":"/kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":42.681581951,"data":"  xm.mark_step()                            # cut the graph each iter (no unbounded growth)\n"}
+,{"stream_name":"stderr","time":42.957556257,"data":"/kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":42.957599857,"data":"  xm.mark_step()                            # cut the graph each iter (no unbounded growth)\n"}
+,{"stream_name":"stderr","time":42.968425417,"data":"/kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":42.968443787,"data":"  xm.mark_step()                            # cut the graph each iter (no unbounded growth)\n"}
+,{"stream_name":"stderr","time":42.978196478,"data":"/kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":42.978236438,"data":"  xm.mark_step()                            # cut the graph each iter (no unbounded growth)\n"}
+,{"stream_name":"stderr","time":43.004759269,"data":"/kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":43.004803039,"data":"  xm.mark_step()                            # cut the graph each iter (no unbounded growth)\n"}
+,{"stream_name":"stderr","time":43.025640051,"data":"/kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":43.025682571,"data":"  xm.mark_step()                            # cut the graph each iter (no unbounded growth)\n"}
+,{"stream_name":"stdout","time":53.718955035,"data":"iter      0/61050 | train 10.5274 | val 10.5284 | lr 2.00e-06 | 0.2min\n"}
+,{"stream_name":"stderr","time":54.714954978,"data":"/kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":54.714994188,"data":"  xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)\n"}
+,{"stream_name":"stderr","time":54.715927558,"data":"/kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":54.715976428,"data":"  xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)\n"}
+,{"stream_name":"stderr","time":54.717150668,"data":"/kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":54.717186568,"data":"  xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)\n"}
+,{"stream_name":"stderr","time":54.718339008,"data":"/kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":54.718351358,"data":"  xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)\n"}
+,{"stream_name":"stderr","time":54.718355798,"data":"/kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":54.718359438,"data":"  xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)\n"}
+,{"stream_name":"stderr","time":54.719265488,"data":"/kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":54.719312428,"data":"  xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)\n"}
+,{"stream_name":"stderr","time":54.721052298000004,"data":"/kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":54.721078468,"data":"  xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)\n"}
+,{"stream_name":"stderr","time":54.737832808,"data":"/kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":54.737869588,"data":"  xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)\n"}
+,{"stream_name":"stdout","time":224.450846886,"data":"iter    500/61050 | train 4.9624 | val 4.9797 | lr 6.00e-04 | 3.0min\n"}
+,{"stream_name":"stdout","time":327.211523132,"data":"iter   1000/61050 | train 4.6343 | val 4.6448 | lr 6.00e-04 | 4.7min\n"}
+,{"stream_name":"stdout","time":427.796699763,"data":"iter   1500/61050 | train 4.4803 | val 4.4916 | lr 5.99e-04 | 6.4min\n"}
+,{"stream_name":"stdout","time":527.881465898,"data":"iter   2000/61050 | train 4.4018 | val 4.3960 | lr 5.99e-04 | 8.1min\n"}
+,{"stream_name":"stdout","time":625.709575209,"data":"iter   2500/61050 | train 4.3464 | val 4.3513 | lr 5.98e-04 | 9.7min\n"}
+,{"stream_name":"stdout","time":724.227212374,"data":"iter   3000/61050 | train 4.2898 | val 4.3166 | lr 5.97e-04 | 11.4min\n"}
+,{"stream_name":"stdout","time":828.576865835,"data":"iter   3500/61050 | train 4.2523 | val 4.2779 | lr 5.96e-04 | 13.1min\n"}
+,{"stream_name":"stdout","time":937.234201624,"data":"iter   4000/61050 | train 4.2289 | val 4.2480 | lr 5.95e-04 | 14.9min\n"}
+,{"stream_name":"stdout","time":1033.126970422,"data":"iter   4500/61050 | train 4.1807 | val 4.2254 | lr 5.94e-04 | 16.5min\n"}
+,{"stream_name":"stdout","time":1128.791726174,"data":"iter   5000/61050 | train 4.1684 | val 4.1944 | lr 5.92e-04 | 18.1min\n"}
+,{"stream_name":"stdout","time":2192.789509246,"data":"iter   5500/61050 | train 4.1614 | val 4.1830 | lr 5.90e-04 | 35.8min\n"}
+,{"stream_name":"stdout","time":2314.096382066,"data":"iter   6000/61050 | train 4.1336 | val 4.1627 | lr 5.88e-04 | 37.9min\n"}
+,{"stream_name":"stdout","time":2407.581009625,"data":"iter   6500/61050 | train 4.1313 | val 4.1601 | lr 5.86e-04 | 39.4min\n"}
+,{"stream_name":"stdout","time":2501.344046038,"data":"iter   7000/61050 | train 4.1109 | val 4.1324 | lr 5.84e-04 | 41.0min\n"}
+,{"stream_name":"stdout","time":2594.060789285,"data":"iter   7500/61050 | train 4.1141 | val 4.1364 | lr 5.81e-04 | 42.5min\n"}
+,{"stream_name":"stdout","time":2685.458724943,"data":"iter   8000/61050 | train 4.0929 | val 4.1280 | lr 5.79e-04 | 44.1min\n"}
+,{"stream_name":"stdout","time":3844.354389329,"data":"iter   8500/61050 | train 4.0913 | val 4.0879 | lr 5.76e-04 | 63.4min\n"}
+,{"stream_name":"stdout","time":3938.569125762,"data":"iter   9000/61050 | train 4.0801 | val 4.0902 | lr 5.73e-04 | 64.9min\n"}
+,{"stream_name":"stdout","time":4029.615466652,"data":"iter   9500/61050 | train 4.0779 | val 4.0796 | lr 5.70e-04 | 66.5min\n"}
+,{"stream_name":"stdout","time":4123.615224301,"data":"iter  10000/61050 | train 4.0628 | val 4.0630 | lr 5.67e-04 | 68.0min\n"}
+,{"stream_name":"stdout","time":4220.505496808,"data":"iter  10500/61050 | train 4.0608 | val 4.0786 | lr 5.63e-04 | 69.6min\n"}
+,{"stream_name":"stdout","time":5463.702901114,"data":"iter  11000/61050 | train 4.0256 | val 4.0617 | lr 5.60e-04 | 90.4min\n"}
+,{"stream_name":"stdout","time":5558.989632244,"data":"iter  11500/61050 | train 4.0420 | val 4.0741 | lr 5.56e-04 | 91.9min\n"}
+,{"stream_name":"stdout","time":5650.832210449,"data":"iter  12000/61050 | train 4.0097 | val 4.0529 | lr 5.52e-04 | 93.5min\n"}
+,{"stream_name":"stdout","time":5744.998412138,"data":"iter  12500/61050 | train 4.0218 | val 4.0331 | lr 5.48e-04 | 95.0min\n"}
+,{"stream_name":"stdout","time":5837.838918435,"data":"iter  13000/61050 | train 4.0177 | val 4.0491 | lr 5.44e-04 | 96.6min\n"}
+,{"stream_name":"stdout","time":5929.813886189,"data":"iter  13500/61050 | train 4.0063 | val 4.0360 | lr 5.39e-04 | 98.1min\n"}
+,{"stream_name":"stdout","time":7138.300989965,"data":"iter  14000/61050 | train 3.9942 | val 4.0343 | lr 5.35e-04 | 118.3min\n"}
+,{"stream_name":"stdout","time":7315.15482092,"data":"iter  14500/61050 | train 4.0011 | val 4.0262 | lr 5.30e-04 | 121.2min\n"}
+,{"stream_name":"stdout","time":7409.224154499,"data":"iter  15000/61050 | train 3.9901 | val 4.0439 | lr 5.26e-04 | 122.8min\n"}
+,{"stream_name":"stdout","time":7500.097613298,"data":"iter  15500/61050 | train 3.9747 | val 4.0230 | lr 5.21e-04 | 124.3min\n"}
+,{"stream_name":"stdout","time":7595.538115113,"data":"iter  16000/61050 | train 3.9777 | val 4.0106 | lr 5.16e-04 | 125.9min\n"}
+,{"stream_name":"stdout","time":7690.39119954,"data":"iter  16500/61050 | train 3.9775 | val 3.9960 | lr 5.11e-04 | 127.5min\n"}
+,{"stream_name":"stdout","time":8851.4044431,"data":"iter  17000/61050 | train 3.9748 | val 3.9957 | lr 5.05e-04 | 146.8min\n"}
+,{"stream_name":"stdout","time":9193.880408628,"data":"iter  17500/61050 | train 3.9623 | val 3.9861 | lr 5.00e-04 | 152.5min\n"}
+,{"stream_name":"stdout","time":9354.651144663,"data":"iter  18000/61050 | train 3.9582 | val 3.9853 | lr 4.95e-04 | 155.2min\n"}
+,{"stream_name":"stdout","time":9450.362612435,"data":"iter  18500/61050 | train 3.9534 | val 3.9921 | lr 4.89e-04 | 156.8min\n"}
+,{"stream_name":"stdout","time":9544.058722968,"data":"iter  19000/61050 | train 3.9668 | val 4.0035 | lr 4.83e-04 | 158.4min\n"}
+,{"stream_name":"stdout","time":9635.797776567,"data":"iter  19500/61050 | train 3.9510 | val 3.9883 | lr 4.77e-04 | 159.9min\n"}
+,{"stream_name":"stdout","time":9729.192039301,"data":"iter  20000/61050 | train 3.9387 | val 3.9916 | lr 4.72e-04 | 161.4min\n"}
+,{"stream_name":"stdout","time":9822.898672704,"data":"iter  20500/61050 | train 3.9497 | val 3.9639 | lr 4.66e-04 | 163.0min\n"}
+,{"stream_name":"stdout","time":11062.932063568,"data":"iter  21000/61050 | train 3.9334 | val 3.9676 | lr 4.60e-04 | 183.7min\n"}
+,{"stream_name":"stdout","time":11270.875613549,"data":"iter  21500/61050 | train 3.9296 | val 3.9799 | lr 4.53e-04 | 187.1min\n"}
+,{"stream_name":"stdout","time":11477.991888587,"data":"iter  22000/61050 | train 3.9288 | val 3.9789 | lr 4.47e-04 | 190.6min\n"}
+,{"stream_name":"stdout","time":11685.444732814,"data":"iter  22500/61050 | train 3.9523 | val 3.9750 | lr 4.41e-04 | 194.1min\n"}
+,{"stream_name":"stdout","time":11908.660677593,"data":"iter  23000/61050 | train 3.9283 | val 3.9416 | lr 4.34e-04 | 197.8min\n"}
+,{"stream_name":"stdout","time":12061.275858128,"data":"iter  23500/61050 | train 3.9403 | val 3.9685 | lr 4.28e-04 | 200.3min\n"}
+,{"stream_name":"stdout","time":12152.134480698,"data":"iter  24000/61050 | train 3.9281 | val 3.9465 | lr 4.21e-04 | 201.8min\n"}
+,{"stream_name":"stdout","time":12243.621364933,"data":"iter  24500/61050 | train 3.9090 | val 3.9400 | lr 4.15e-04 | 203.4min\n"}
+,{"stream_name":"stdout","time":12337.26521076,"data":"iter  25000/61050 | train 3.9226 | val 3.9551 | lr 4.08e-04 | 204.9min\n"}
+,{"stream_name":"stdout","time":12429.648043001,"data":"iter  25500/61050 | train 3.8864 | val 3.9525 | lr 4.01e-04 | 206.5min\n"}
+,{"stream_name":"stdout","time":12522.823635569,"data":"iter  26000/61050 | train 3.8900 | val 3.9378 | lr 3.95e-04 | 208.0min\n"}
+,{"stream_name":"stdout","time":13740.220860729,"data":"iter  26500/61050 | train 3.8778 | val 3.9295 | lr 3.88e-04 | 228.3min\n"}
+,{"stream_name":"stdout","time":13953.002884746,"data":"iter  27000/61050 | train 3.8964 | val 3.9200 | lr 3.81e-04 | 231.8min\n"}
+,{"stream_name":"stdout","time":14047.72492088,"data":"iter  27500/61050 | train 3.9060 | val 3.9351 | lr 3.74e-04 | 233.4min\n"}
+,{"stream_name":"stdout","time":14138.946488483,"data":"iter  28000/61050 | train 3.8900 | val 3.9224 | lr 3.67e-04 | 234.9min\n"}
+,{"stream_name":"stdout","time":14840.680487411,"data":"iter  28500/61050 | train 3.8966 | val 3.9322 | lr 3.60e-04 | 246.6min\n"}
+,{"stream_name":"stdout","time":15049.617989099,"data":"iter  29000/61050 | train 3.8646 | val 3.9270 | lr 3.53e-04 | 250.1min\n"}
+,{"stream_name":"stdout","time":15259.265418995,"data":"iter  29500/61050 | train 3.8891 | val 3.9051 | lr 3.46e-04 | 253.6min\n"}
+,{"stream_name":"stdout","time":15605.195416252,"data":"iter  30000/61050 | train 3.8869 | val 3.9139 | lr 3.39e-04 | 259.4min\n"}
+,{"stream_name":"stdout","time":15696.046328876,"data":"iter  30500/61050 | train 3.8723 | val 3.9153 | lr 3.32e-04 | 260.9min\n"}
+,{"stream_name":"stdout","time":16013.716862012,"data":"iter  31000/61050 | train 3.8847 | val 3.9056 | lr 3.25e-04 | 266.2min\n"}
+,{"stream_name":"stdout","time":16105.68149204,"data":"iter  31500/61050 | train 3.8607 | val 3.9202 | lr 3.18e-04 | 267.7min\n"}
+,{"stream_name":"stdout","time":16195.341633122,"data":"iter  32000/61050 | train 3.8616 | val 3.9066 | lr 3.12e-04 | 269.2min\n"}
+,{"stream_name":"stdout","time":16284.457799949,"data":"iter  32500/61050 | train 3.8699 | val 3.9070 | lr 3.05e-04 | 270.7min\n"}
+,{"stream_name":"stdout","time":16895.483653371,"data":"iter  33000/61050 | train 3.8657 | val 3.8986 | lr 2.98e-04 | 280.9min\n"}
+,{"stream_name":"stdout","time":17200.266117087,"data":"iter  33500/61050 | train 3.8633 | val 3.8903 | lr 2.91e-04 | 286.0min\n"}
+,{"stream_name":"stdout","time":17358.470943907,"data":"iter  34000/61050 | train 3.8526 | val 3.8833 | lr 2.84e-04 | 288.6min\n"}
+,{"stream_name":"stdout","time":17454.200171879,"data":"iter  34500/61050 | train 3.8616 | val 3.8873 | lr 2.77e-04 | 290.2min\n"}
+,{"stream_name":"stdout","time":17546.385963011,"data":"iter  35000/61050 | train 3.8425 | val 3.8818 | lr 2.70e-04 | 291.7min\n"}
+,{"stream_name":"stdout","time":17637.325635964,"data":"iter  35500/61050 | train 3.8560 | val 3.8637 | lr 2.63e-04 | 293.2min\n"}
+,{"stream_name":"stdout","time":17730.320823137,"data":"iter  36000/61050 | train 3.8196 | val 3.8896 | lr 2.57e-04 | 294.8min\n"}
+,{"stream_name":"stdout","time":18957.216372765,"data":"iter  36500/61050 | train 3.8412 | val 3.8697 | lr 2.50e-04 | 315.2min\n"}
+,{"stream_name":"stdout","time":19076.877523224,"data":"iter  37000/61050 | train 3.8311 | val 3.8671 | lr 2.43e-04 | 317.2min\n"}
+,{"stream_name":"stdout","time":19167.442243385,"data":"iter  37500/61050 | train 3.8467 | val 3.8741 | lr 2.37e-04 | 318.8min\n"}
+,{"stream_name":"stdout","time":19258.59514085,"data":"iter  38000/61050 | train 3.8282 | val 3.8839 | lr 2.30e-04 | 320.3min\n"}
+,{"stream_name":"stdout","time":19349.218012886,"data":"iter  38500/61050 | train 3.8379 | val 3.8593 | lr 2.24e-04 | 321.8min\n"}
+,{"stream_name":"stdout","time":19444.060492415,"data":"iter  39000/61050 | train 3.8315 | val 3.8622 | lr 2.17e-04 | 323.4min\n"}
+,{"stream_name":"stdout","time":19536.359818048,"data":"iter  39500/61050 | train 3.8232 | val 3.8726 | lr 2.11e-04 | 324.9min\n"}
+,{"stream_name":"stdout","time":20627.070366143,"data":"iter  40000/61050 | train 3.8088 | val 3.8479 | lr 2.05e-04 | 343.1min\n"}
+,{"stream_name":"stdout","time":20721.42014062,"data":"iter  40500/61050 | train 3.8235 | val 3.8427 | lr 1.99e-04 | 344.6min\n"}
+,{"stream_name":"stdout","time":20815.599115736,"data":"iter  41000/61050 | train 3.8043 | val 3.8654 | lr 1.93e-04 | 346.2min\n"}
+,{"stream_name":"stdout","time":20906.907539261,"data":"iter  41500/61050 | train 3.7934 | val 3.8580 | lr 1.87e-04 | 347.7min\n"}
+,{"stream_name":"stdout","time":21001.394246882,"data":"iter  42000/61050 | train 3.8022 | val 3.8591 | lr 1.81e-04 | 349.3min\n"}
+,{"stream_name":"stdout","time":21092.192883754,"data":"iter  42500/61050 | train 3.8021 | val 3.8406 | lr 1.75e-04 | 350.8min\n"}
+,{"stream_name":"stdout","time":22285.913525088,"data":"iter  43000/61050 | train 3.8047 | val 3.8522 | lr 1.69e-04 | 370.7min\n"}
+,{"stream_name":"stdout","time":22489.663506902,"data":"iter  43500/61050 | train 3.8067 | val 3.8354 | lr 1.64e-04 | 374.1min\n"}
+,{"stream_name":"stdout","time":22583.858146867,"data":"iter  44000/61050 | train 3.7713 | val 3.8378 | lr 1.58e-04 | 375.7min\n"}
+,{"stream_name":"stdout","time":22673.765127858,"data":"iter  44500/61050 | train 3.7840 | val 3.8384 | lr 1.53e-04 | 377.2min\n"}
+,{"stream_name":"stdout","time":22764.066982918,"data":"iter  45000/61050 | train 3.7856 | val 3.8319 | lr 1.48e-04 | 378.7min\n"}
+,{"stream_name":"stdout","time":22857.066374997,"data":"iter  45500/61050 | train 3.7957 | val 3.8250 | lr 1.43e-04 | 380.2min\n"}
+,{"stream_name":"stdout","time":22949.109626575,"data":"iter  46000/61050 | train 3.7972 | val 3.8089 | lr 1.38e-04 | 381.8min\n"}
+,{"stream_name":"stdout","time":24111.589363348,"data":"iter  46500/61050 | train 3.7634 | val 3.8404 | lr 1.33e-04 | 401.2min\n"}
+,{"stream_name":"stdout","time":24199.594559103,"data":"iter  47000/61050 | train 3.7708 | val 3.8205 | lr 1.28e-04 | 402.6min\n"}
+,{"stream_name":"stdout","time":24289.992986028,"data":"iter  47500/61050 | train 3.7660 | val 3.8197 | lr 1.24e-04 | 404.1min\n"}
+,{"stream_name":"stdout","time":24380.726362618,"data":"iter  48000/61050 | train 3.7734 | val 3.8113 | lr 1.19e-04 | 405.6min\n"}
+,{"stream_name":"stdout","time":24471.596515014,"data":"iter  48500/61050 | train 3.7847 | val 3.8028 | lr 1.15e-04 | 407.2min\n"}
+,{"stream_name":"stdout","time":24562.261341681,"data":"iter  49000/61050 | train 3.7648 | val 3.8180 | lr 1.11e-04 | 408.7min\n"}
+,{"stream_name":"stdout","time":25720.000900616,"data":"iter  49500/61050 | train 3.7682 | val 3.8102 | lr 1.07e-04 | 428.0min\n"}
+,{"stream_name":"stdout","time":25813.305584109,"data":"iter  50000/61050 | train 3.7585 | val 3.8168 | lr 1.03e-04 | 429.5min\n"}
+,{"stream_name":"stdout","time":25905.034166036,"data":"iter  50500/61050 | train 3.7491 | val 3.8157 | lr 9.92e-05 | 431.0min\n"}
+,{"stream_name":"stdout","time":25996.846656363,"data":"iter  51000/61050 | train 3.7605 | val 3.7873 | lr 9.57e-05 | 432.6min\n"}
+,{"stream_name":"stdout","time":26646.217276728,"data":"iter  51500/61050 | train 3.7523 | val 3.8231 | lr 9.23e-05 | 443.4min\n"}
+,{"stream_name":"stdout","time":26864.662649538,"data":"iter  52000/61050 | train 3.7585 | val 3.8091 | lr 8.90e-05 | 447.0min\n"}
+,{"stream_name":"stdout","time":26955.702774133,"data":"iter  52500/61050 | train 3.7709 | val 3.7972 | lr 8.60e-05 | 448.6min\n"}
+,{"stream_name":"stdout","time":27046.639335229,"data":"iter  53000/61050 | train 3.7617 | val 3.7896 | lr 8.31e-05 | 450.1min\n"}
+,{"stream_name":"stdout","time":27137.81592906,"data":"iter  53500/61050 | train 3.7476 | val 3.7986 | lr 8.03e-05 | 451.6min\n"}
+,{"stream_name":"stdout","time":27228.763363385,"data":"iter  54000/61050 | train 3.7632 | val 3.8036 | lr 7.77e-05 | 453.1min\n"}
+,{"stream_name":"stdout","time":27318.373060298,"data":"iter  54500/61050 | train 3.7544 | val 3.8010 | lr 7.53e-05 | 454.6min\n"}
+,{"stream_name":"stdout","time":27409.883913914,"data":"iter  55000/61050 | train 3.7399 | val 3.7770 | lr 7.31e-05 | 456.1min\n"}
+,{"stream_name":"stdout","time":28574.454718666,"data":"iter  55500/61050 | train 3.7626 | val 3.7868 | lr 7.10e-05 | 475.5min\n"}
+,{"stream_name":"stdout","time":28756.162128078,"data":"iter  56000/61050 | train 3.7612 | val 3.7940 | lr 6.92e-05 | 478.6min\n"}
+,{"stream_name":"stdout","time":29010.749922337,"data":"iter  56500/61050 | train 3.7535 | val 3.7789 | lr 6.74e-05 | 482.8min\n"}
+,{"stream_name":"stdout","time":29010.757534457,"data":"TIME LIMIT 28800s reached -\u003e checkpoint + stop at iter 56500\n"}
+,{"stream_name":"stdout","time":29010.770611065,"data":"DONE at iter 56500 | best val 3.7770 | model -\u003e /kaggle/working/out/best.pt\n"}
+,{"stream_name":"stderr","time":29132.489781613,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":29134.955587334,"data":"[NbConvertApp] Writing 369937 bytes to __results__.html\n"}
+]

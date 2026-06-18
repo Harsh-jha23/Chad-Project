@@ -1,0 +1,71 @@
+13.9s 1 /usr/local/lib/python3.12/site-packages/torch_xla/experimental/gru.py:113: SyntaxWarning: invalid escape sequence '\_'
+13.9s 2 * **h_n**: tensor of shape :math:`(D * \text{num\_layers}, H_{out})` or
+19.0s 3 /usr/local/lib/python3.12/site-packages/torch_xla/__init__.py:258: UserWarning: `tensorflow` can conflict with `torch-xla`. Prefer `tensorflow-cpu` when using PyTorch/XLA. To silence this warning, `pip uninstall -y tensorflow && pip install tensorflow-cpu`. If you are in a notebook environment such as Colab or Kaggle, restart your notebook runtime afterwards.
+19.0s 4 warnings.warn(
+20.9s 5 torch 2.8.0+cpu | torch_xla 2.8.0
+37.1s 6 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+37.1s 7 device = xm.xla_device()
+37.1s 8 TPU up: device=xla:0 | world=8 | ordinal=0
+37.1s 9 train=4,001,020,617 tok | val=20,217,236 tok | world=8 | 65,536 tok/step | 61,050 steps
+37.2s 10 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+37.2s 11 device = xm.xla_device()
+37.2s 12 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+37.2s 13 device = xm.xla_device()
+37.2s 14 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+37.2s 15 device = xm.xla_device()
+37.2s 16 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+37.2s 17 device = xm.xla_device()
+37.3s 18 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+37.3s 19 device = xm.xla_device()
+37.3s 20 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+37.3s 21 device = xm.xla_device()
+37.3s 22 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+37.3s 23 device = xm.xla_device()
+44.2s 24 params: 123,489,024 total (~123M)
+54.8s 25 iter      0/61050 | train 10.5282 | val 10.5283 | lr 2.00e-06 | 0.2min
+58.7s 26 step 1/20 | loss 10.538 | 14.4s
+83.3s 27 step 2/20 | loss 10.498 | 39.0s
+126.4s 28 step 3/20 | loss 10.474 | 82.1s
+186.7s 29 step 4/20 | loss 10.358 | 142.5s
+265.5s 30 step 5/20 | loss 10.260 | 221.3s
+460.1s 31 https://symbolize.stripped_domain/r/?trace=7c0def8799ee,7c0def81edef&map=
+460.1s 32 *** SIGTERM received by PID 79 (TID 79) on cpu 74 from PID 7; stack trace: ***
+461.2s 33 PC: @     0x7c0def8799ee  (unknown)  (unknown)
+461.2s 34 @     0x7c0936db47e5       1904  (unknown)
+461.2s 35 @     0x7c0def81edf0  (unknown)  (unknown)
+461.2s 36 https://symbolize.stripped_domain/r/?trace=7c0def8799ee,7c0936db47e4,7c0def81edef&map=
+461.2s 37 E0617 09:52:38.275271      79 coredump_hook.cc:247] RAW: Remote crash gathering disabled for SIGTERM.
+470.5s 38 Traceback (most recent call last):
+470.5s 39 File "/kaggle/src/script.py", line 366, in <module>
+470.5s 40 launch(cfg=cfg, watchdog_s=1500)
+470.5s 41 File "/kaggle/src/script.py", line 360, in launch
+470.5s 42 xmp.spawn(_mp_fn, args=(cfg,), start_method="fork")   # no nprocs = all chips
+470.5s 43 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+470.5s 44 File "/usr/local/lib/python3.12/site-packages/torch_xla/distributed/xla_multiprocessing.py", line 43, in spawn
+470.5s 45 return pjrt.spawn(fn, nprocs, start_method, args)
+470.5s 46 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+470.5s 47 File "/usr/local/lib/python3.12/site-packages/torch_xla/_internal/pjrt.py", line 213, in spawn
+470.5s 48 run_multiprocess(spawn_fn, start_method=start_method)
+470.5s 49 File "/usr/local/lib/python3.12/site-packages/torch_xla/_internal/pjrt.py", line 169, in run_multiprocess
+470.5s 50 replica_results = list(
+470.5s 51 ^^^^^
+470.5s 52 File "/usr/local/lib/python3.12/site-packages/torch_xla/_internal/pjrt.py", line 171, in <genexpr>
+470.5s 53 result.items() for result in process_results))
+470.5s 54 ^^^^^^^^^^^^^^^
+470.5s 55 File "/usr/local/lib/python3.12/concurrent/futures/process.py", line 636, in _chain_from_iterable_of_lists
+470.5s 56 for element in iterable:
+470.5s 57 ^^^^^^^^
+470.5s 58 File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+470.5s 59 yield _result_or_cancel(fs.pop())
+470.5s 60 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+470.5s 61 File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+470.5s 62 return fut.result(timeout)
+470.5s 63 ^^^^^^^^^^^^^^^^^^^
+470.5s 64 File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+470.5s 65 return self.__get_result()
+470.5s 66 ^^^^^^^^^^^^^^^^^^^
+470.5s 67 File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+470.5s 68 raise self._exception
+470.5s 69 concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.
+1525.4s 70 [NbConvertApp] Converting notebook __script__.ipynb to html
+1527.9s 71 [NbConvertApp] Writing 361123 bytes to __results__.html

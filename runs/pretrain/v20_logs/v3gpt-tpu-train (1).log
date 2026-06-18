@@ -1,0 +1,92 @@
+13.8s 1 /usr/local/lib/python3.12/site-packages/torch_xla/experimental/gru.py:113: SyntaxWarning: invalid escape sequence '\_'
+13.8s 2 * **h_n**: tensor of shape :math:`(D * \text{num\_layers}, H_{out})` or
+19.9s 3 /usr/local/lib/python3.12/site-packages/torch_xla/__init__.py:258: UserWarning: `tensorflow` can conflict with `torch-xla`. Prefer `tensorflow-cpu` when using PyTorch/XLA. To silence this warning, `pip uninstall -y tensorflow && pip install tensorflow-cpu`. If you are in a notebook environment such as Colab or Kaggle, restart your notebook runtime afterwards.
+19.9s 4 warnings.warn(
+21.7s 5 torch 2.8.0+cpu | torch_xla 2.8.0
+38.1s 6 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+38.1s 7 device = xm.xla_device()
+38.1s 8 TPU up: device=xla:0 | world=8 | ordinal=0
+38.1s 9 train=4,001,020,617 tok | val=20,217,236 tok | world=8 | 65,536 tok/step | 61,050 steps
+38.1s 10 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+38.1s 11 device = xm.xla_device()
+38.2s 12 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+38.2s 13 device = xm.xla_device()
+38.2s 14 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+38.2s 15 device = xm.xla_device()
+38.2s 16 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+38.2s 17 device = xm.xla_device()
+38.3s 18 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+38.3s 19 device = xm.xla_device()
+38.3s 20 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+38.3s 21 device = xm.xla_device()
+38.3s 22 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+38.3s 23 device = xm.xla_device()
+45.0s 24 params: 98,913,024 total (~99M)  [pre-retie 123,489,024]
+45.3s 25 /kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead
+45.3s 26 xm.mark_step()                            # cut the graph each iter (no unbounded growth)
+45.8s 27 /kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead
+45.8s 28 xm.mark_step()                            # cut the graph each iter (no unbounded growth)
+46.0s 29 /kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead
+46.0s 30 xm.mark_step()                            # cut the graph each iter (no unbounded growth)
+46.1s 31 /kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead
+46.1s 32 xm.mark_step()                            # cut the graph each iter (no unbounded growth)
+46.2s 33 /kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead
+46.2s 34 xm.mark_step()                            # cut the graph each iter (no unbounded growth)
+46.2s 35 /kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead
+46.2s 36 xm.mark_step()                            # cut the graph each iter (no unbounded growth)
+46.3s 37 /kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead
+46.3s 38 xm.mark_step()                            # cut the graph each iter (no unbounded growth)
+46.3s 39 /kaggle/src/script.py:299: DeprecationWarning: Use torch_xla.sync instead
+46.3s 40 xm.mark_step()                            # cut the graph each iter (no unbounded growth)
+54.8s 41 iter      0/61050 | train 10.5263 | val 10.5300 | lr 2.00e-06 | 0.2min
+55.8s 42 /kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead
+55.8s 43 xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)
+55.8s 44 /kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead
+55.8s 45 xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)
+55.8s 46 /kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead
+55.8s 47 xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)
+55.8s 48 /kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead
+55.8s 49 xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)
+55.8s 50 /kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead
+55.8s 51 xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)
+55.8s 52 /kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead
+55.8s 53 xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)
+55.9s 54 /kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead
+55.9s 55 xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)
+55.9s 56 /kaggle/src/script.py:364: DeprecationWarning: Use torch_xla.sync instead
+55.9s 57 xm.mark_step()                                # ALWAYS cut the graph each step (THE v19 fix)
+77.7s 58 step 1/30 | loss 10.532 | 31.57s/step
+100.7s 59 step 2/30 | loss 10.500 | 22.97s/step
+101.1s 60 step 3/30 | loss 10.449 | 1.40s/step
+101.5s 61 step 4/30 | loss 10.381 | 0.35s/step
+101.8s 62 step 5/30 | loss 10.291 | 0.38s/step
+102.2s 63 step 6/30 | loss 10.173 | 0.33s/step
+102.5s 64 step 7/30 | loss 9.993 | 0.35s/step
+102.9s 65 step 8/30 | loss 9.883 | 0.35s/step
+103.2s 66 step 9/30 | loss 9.724 | 0.34s/step
+103.5s 67 step 10/30 | loss 9.668 | 0.33s/step
+103.9s 68 step 11/30 | loss 9.520 | 0.35s/step
+104.2s 69 step 12/30 | loss 9.468 | 0.32s/step
+104.6s 70 step 13/30 | loss 9.401 | 0.36s/step
+104.9s 71 step 14/30 | loss 9.445 | 0.33s/step
+105.2s 72 step 15/30 | loss 9.338 | 0.34s/step
+106.0s 73 iter     15/61050 | train 9.3558 | val 9.3663 | lr 3.20e-05 | 1.0min
+110.7s 74 step 16/30 | loss 9.379 | 3.76s/step
+111.1s 75 step 17/30 | loss 9.382 | 2.06s/step
+111.4s 76 step 18/30 | loss 9.317 | 0.34s/step
+111.7s 77 step 19/30 | loss 9.338 | 0.34s/step
+112.1s 78 step 20/30 | loss 9.304 | 0.38s/step
+112.5s 79 step 21/30 | loss 9.168 | 0.35s/step
+112.8s 80 step 22/30 | loss 9.135 | 0.37s/step
+113.2s 81 step 23/30 | loss 9.076 | 0.36s/step
+113.5s 82 step 24/30 | loss 9.076 | 0.35s/step
+113.9s 83 step 25/30 | loss 8.971 | 0.34s/step
+114.2s 84 step 26/30 | loss 8.962 | 0.35s/step
+114.6s 85 step 27/30 | loss 8.829 | 0.34s/step
+114.9s 86 step 28/30 | loss 8.761 | 0.37s/step
+115.3s 87 step 29/30 | loss 8.688 | 0.35s/step
+115.6s 88 step 30/30 | loss 8.662 | 0.34s/step
+115.6s 89 SMOKE done: 30 steps
+115.6s 90 DONE at iter 30 | best val 9.3663 | model -> /kaggle/working/out/best.pt
+1825.6s 91 [NbConvertApp] Converting notebook __script__.ipynb to html
+1828.1s 92 [NbConvertApp] Writing 369012 bytes to __results__.html
