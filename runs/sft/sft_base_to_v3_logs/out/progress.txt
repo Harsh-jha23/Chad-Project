@@ -1,0 +1,51 @@
+TPU up: device=xla:0 | world=8 | ordinal=0
+data_dir resolved via glob -> /kaggle/input/datasets/vermarjun/v3gpt-sft-v3
+loss-masking ON (train_mask.bin found) -> loss only on response tokens
+train=24,317,337 tok | val=71,309 tok | world=8 | 32,768 tok/step | 2,226 steps
+params: 98,913,024 total (~99M)  [pre-retie 123,489,024]
+WARM-START from /kaggle/input/datasets/vermarjun/v3gpt-ckpt/ckpt.pt: weights only -> fresh optimizer + LR schedule (iter 0)
+iter      0/2226 | train 3.1399 | val 3.0925 | lr 1.00e-06 | 0.2min
+  [save best.pt] wrote in 0.0s
+iter    100/2226 | train 2.4378 | val 2.4357 | lr 4.99e-05 | 1.1min
+  [save best.pt] wrote in 0.0s
+iter    200/2226 | train 2.3550 | val 2.3677 | lr 4.95e-05 | 1.4min
+  [save best.pt] wrote in 0.0s
+iter    300/2226 | train 2.2831 | val 2.3057 | lr 4.86e-05 | 1.7min
+  [save best.pt] wrote in 0.0s
+iter    400/2226 | train 2.2489 | val 2.2768 | lr 4.72e-05 | 2.4min
+  [save best.pt] wrote in 0.0s
+iter    500/2226 | train 2.2243 | val 2.2430 | lr 4.54e-05 | 2.7min
+  [save best.pt] wrote in 0.0s
+iter    600/2226 | train 2.1798 | val 2.2105 | lr 4.33e-05 | 3.0min
+  [save best.pt] wrote in 0.0s
+iter    700/2226 | train 2.1447 | val 2.1995 | lr 4.08e-05 | 3.3min
+  [save best.pt] wrote in 0.0s
+iter    800/2226 | train 2.1325 | val 2.1814 | lr 3.80e-05 | 3.6min
+  [save best.pt] wrote in 0.0s
+iter    900/2226 | train 2.1269 | val 2.1894 | lr 3.51e-05 | 4.0min
+iter   1000/2226 | train 2.0937 | val 2.1767 | lr 3.20e-05 | 4.3min
+  [save best.pt] wrote in 0.0s
+  [save ckpt.pt] wrote in 0.0s
+iter   1100/2226 | train 2.0809 | val 2.1643 | lr 2.87e-05 | 4.6min
+  [save best.pt] wrote in 0.0s
+iter   1200/2226 | train 2.0675 | val 2.1550 | lr 2.55e-05 | 4.9min
+  [save best.pt] wrote in 0.0s
+iter   1300/2226 | train 2.0588 | val 2.1545 | lr 2.23e-05 | 5.3min
+  [save best.pt] wrote in 0.0s
+iter   1400/2226 | train 2.0514 | val 2.1558 | lr 1.92e-05 | 5.6min
+iter   1500/2226 | train 2.0425 | val 2.1470 | lr 1.63e-05 | 5.9min
+  [save best.pt] wrote in 0.0s
+iter   1600/2226 | train 2.0425 | val 2.1341 | lr 1.36e-05 | 6.2min
+  [save best.pt] wrote in 0.0s
+iter   1700/2226 | train 2.0224 | val 2.1293 | lr 1.12e-05 | 6.5min
+  [save best.pt] wrote in 0.0s
+iter   1800/2226 | train 2.0268 | val 2.1223 | lr 9.12e-06 | 6.9min
+  [save best.pt] wrote in 0.0s
+iter   1900/2226 | train 2.0214 | val 2.1293 | lr 7.45e-06 | 7.2min
+iter   2000/2226 | train 2.0095 | val 2.1227 | lr 6.19e-06 | 7.5min
+  [save ckpt.pt] wrote in 0.0s
+iter   2100/2226 | train 1.9985 | val 2.1153 | lr 5.37e-06 | 7.8min
+  [save best.pt] wrote in 0.0s
+iter   2200/2226 | train 1.9980 | val 2.1263 | lr 5.02e-06 | 8.2min
+  [save ckpt.pt] wrote in 0.0s
+DONE at iter 2227 | best val 2.1153 | model -> /kaggle/working/out/best.pt
