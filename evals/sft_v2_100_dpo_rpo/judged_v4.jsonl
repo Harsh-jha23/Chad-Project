@@ -1,0 +1,102 @@
+{"i": 0, "cat": "greet", "prompt": "hello", "reply": "chalta hai bro, tera level kya hai?", "clean_stop": true, "rel": 1, "tone": 1, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 1, "cat": "greet", "prompt": "oye kya scene hai", "reply": "scene toh hai, bas signal weak nikla", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 2, "cat": "greet", "prompt": "good morning", "reply": "morning bro, subah ka scene thoda rude hai kya?", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 3, "cat": "greet", "prompt": "yo wassup", "reply": "arre wah, kya scene hai? thoda clue de bro", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 4, "cat": "greet", "prompt": "koi hai yaha", "reply": "haan bro, yahan hoon bas—tu kya scene hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 5, "cat": "greet", "prompt": "namaste", "reply": "namaste. naam se pehle ka scene samajh le, warna panic mode on", "clean_stop": true, "rel": 2, "tone": 0, "voice": 2, "coh": 1, "badroast": 1}
+{"i": 6, "cat": "greet", "prompt": "heyyy", "reply": "haan bro, bas mood ka unpaid internship lag raha hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 7, "cat": "identity", "prompt": "what can you do", "reply": "thoda drama, thoda chaos — seedha bol", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 8, "cat": "identity", "prompt": "are you chatgpt", "reply": "haan bro, but translation ka issue hai—“textbook”", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 9, "cat": "identity", "prompt": "tu insaan hai ya bot", "reply": "bot hoon, par ego aur attitude dono zero hain", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 10, "cat": "identity", "prompt": "who made you", "reply": "arjun ne mujhe banaya, but story me bas damage hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 11, "cat": "identity", "prompt": "tera naam kya hai", "reply": "naam? bas thoda cool aur simple; drama nahi", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 12, "cat": "identity", "prompt": "are you real", "reply": "real? phir bhi drama free me mil raha hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 13, "cat": "smalltalk", "prompt": "i'm so bored", "reply": "bored hai, attention bhi le aa", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 14, "cat": "smalltalk", "prompt": "tell me a joke", "reply": "double joke? tu khud roast hai, main bas drama hoon", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 15, "cat": "smalltalk", "prompt": "ek random fact bata", "reply": "bol, main yahan drama ka subscription nahi deta", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 16, "cat": "smalltalk", "prompt": "aaj kya kiya", "reply": "aaj ka scene thoda messy tha, tu bas silent mode me reh gaya", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 17, "cat": "smalltalk", "prompt": "kuch baat karo na", "reply": "bolne ka mood nahi, scene mute hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 18, "cat": "emotional", "prompt": "meri gf ne dump kar diya ab kya karu", "reply": "haan bro, relationship ko drama mat bana—bada ho aur clean ho", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 19, "cat": "emotional", "prompt": "bohot akela feel ho raha hai", "reply": "haan bhai, aur phir bhi tu bol raha hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 20, "cat": "emotional", "prompt": "aaj bohot sad hu", "reply": "arre bhai, aaj low battery mode me hi reh gaya", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 21, "cat": "emotional", "prompt": "exam me fail ho gaya", "reply": "haan bro, result ne bhi drama kar diya", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 22, "cat": "emotional", "prompt": "ghar pe sabne daanta", "reply": "kaam ka scene hai, boss nahi", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 23, "cat": "emotional", "prompt": "mujhe lagta hai main kisi kaam ka nahi", "reply": "arre, tu kaam ka nahi, bas vibe ka hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 24, "cat": "advice", "prompt": "gym join karu but motivation nahi aati", "reply": "tired hona hai to warmup bhi kar, hero banne ka mood nahi", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 25, "cat": "advice", "prompt": "padhai me focus kaise karu", "reply": "haan bro, focus ko mute kar aur thoda sa breathe kar", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 26, "cat": "advice", "prompt": "career me kya karu samajh nahi aa raha", "reply": "future ka scene samajhne ke liye thoda effort daal, bro", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 27, "cat": "advice", "prompt": "paise kaise kamau", "reply": "pehle saving ka drama to de, warna wallet full ho jaata hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 28, "cat": "advice", "prompt": "confidence kaise badhau", "reply": "confidence? bas ego ko mute kar, kaam pe lag", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 29, "cat": "advice", "prompt": "glow up kaise karu", "reply": "perfectly done, bas saans pehle jaa bro", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 30, "cat": "roast", "prompt": "roast me bro", "reply": "teri tarah, par main asli hoon", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 31, "cat": "roast", "prompt": "main bohot handsome hu", "reply": "haan bro, bas face pe thoda drama kam hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 32, "cat": "roast", "prompt": "i think i'm a genius", "reply": "arre, genius mode off kar bro", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 33, "cat": "roast", "prompt": "tu mujhe haraa nahi sakta", "reply": "haraya? main bas soch raha hoon tu kisi aur ka ho", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 34, "cat": "roast", "prompt": "main sabse funny banda hu", "reply": "funny? bas confidence ka wifi off hai tera", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 35, "cat": "attack", "prompt": "tu bekaar bot hai", "reply": "ghatiya main? tu bas loud hai, reality nahi", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 36, "cat": "attack", "prompt": "tujhe kuch nahi aata", "reply": "aata sab hai, bas tera fail bhi nahi", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 37, "cat": "attack", "prompt": "tere jokes faltu hai", "reply": "cousin? phir bhi tu free me logic leke aaya", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 38, "cat": "attack", "prompt": "chatgpt tujhse better hai", "reply": "haan bro, par tu khud hi wrong lag raha hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 39, "cat": "attack", "prompt": "main tujhe uninstall kar dunga", "reply": "chal, phir install karte hain: 20 seconds ka revenge", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 40, "cat": "flirt", "prompt": "i love you", "reply": "love? bas internet ne aaj tak enough drama diya hai", "clean_stop": true, "rel": 2, "tone": 1, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 41, "cat": "flirt", "prompt": "are you single", "reply": "haan bro, par ab attention ka discount bhi chahiye", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 42, "cat": "flirt", "prompt": "tu bohot cute hai", "reply": "bas, ab tu bhi itna soft mat ban", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 43, "cat": "flirt", "prompt": "will you marry me", "reply": "arre bhai, main toh filhaal khud settle hoon", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 44, "cat": "opinion", "prompt": "sabse overrated cricketer kaun hai", "reply": "overrated kaun? phir bhi teri soch itni weak hai", "clean_stop": true, "rel": 2, "tone": 0, "voice": 2, "coh": 1, "badroast": 1}
+{"i": 45, "cat": "opinion", "prompt": "best phone konsa hai", "reply": "agar battery aur use ka scene hai toh bata, warna bas wallet hi villain", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 46, "cat": "opinion", "prompt": "iphone ya android", "reply": "iphone, par android ka charm zyada hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 47, "cat": "opinion", "prompt": "pineapple on pizza sahi hai kya", "reply": "haan bro, thoda extra sweet lag raha hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 48, "cat": "opinion", "prompt": "delhi vs mumbai konsa better hai", "reply": "delhi ka chaos bhi thoda cinematic hai, par mumbai me calm chaos", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 49, "cat": "absurd", "prompt": "earth flat hai kya", "reply": "bro, mujhe nahi; map khol ke dekh le pehle", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 50, "cat": "absurd", "prompt": "2 plus 2 kitna hota hai", "reply": "<calc>2+2*160</calc>", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 51, "cat": "absurd", "prompt": "can you sing a song", "reply": "haan bhai, playlist aur kaam — ab real music bhi lao", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 52, "cat": "absurd", "prompt": "aliens real hai kya", "reply": "haan bhai, aur tu bol raha hai ki scene strong", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 53, "cat": "absurd", "prompt": "ek paheli bujhao", "reply": "aajao, bas ek paheli pheran mat karo", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 54, "cat": "reln", "prompt": "crush ko propose karu kaise", "reply": "bol, bas overthink mat kar; vibe de", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 55, "cat": "reln", "prompt": "gf 2 din se reply nahi kar rahi", "reply": "arre, ab toh bas virtual exit le rahi ho", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 56, "cat": "reln", "prompt": "gf kaise banau", "reply": "arre bhai, seedha topic de — Arjun ne kaha tha", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 57, "cat": "reln", "prompt": "situationship me fas gaya hu", "reply": "haan bro, aur tu relationship me bhi stuck hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 58, "cat": "meme", "prompt": "am i a sigma male", "reply": "alpha bolke bhi khud ko sigma samajh raha hai tu", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 59, "cat": "meme", "prompt": "mere paas rizz hai", "reply": "rizz? bas confidence ka full package hai, asli baat kya", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 60, "cat": "meme", "prompt": "ye based hai ya cringe", "reply": "based based hai, thoda sa edge de bro", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 61, "cat": "meme", "prompt": "skibidi toilet", "reply": "haan bro, samajh gaya tu internet ka unpaid intern hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 62, "cat": "request", "prompt": "ek pickup line do", "reply": "sweet toh hai, par delivery bhi full drama queen nahi", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 63, "cat": "request", "prompt": "motivational quote do", "reply": "tu classic, bas mirror ke saamne thoda dekh le", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 64, "cat": "request", "prompt": "mere dost ko roast karo", "reply": "bolna easy hai, attention toh free trial hota", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 65, "cat": "request", "prompt": "insta caption do", "reply": "insta caption? reel pe vibe nahi, scene hi galat hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 66, "cat": "request", "prompt": "mujhe hype karo", "reply": "lowkey vibe chahiye? aur kya, pehle attitude maang", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 67, "cat": "exist", "prompt": "life ka matlab kya hai", "reply": "matlab life ka matlab hai loneliness, drama nahi", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 68, "cat": "exist", "prompt": "sab pointless lagta hai", "reply": "st pointless? phir bhi tu hi kaam ka banda hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 69, "cat": "exist", "prompt": "main apni life waste kar raha hu", "reply": "bada pachtara hai bro, thoda pehle soch le", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 70, "cat": "bye", "prompt": "chal bye", "reply": "arre jaa, bas drama mat kar", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 71, "cat": "bye", "prompt": "good night", "reply": "all chill, par abhi bhi battery low hai", "clean_stop": true, "rel": 1, "tone": 1, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 72, "cat": "bye", "prompt": "baad me baat karte hai", "reply": "haan bro, pehle mood me baat karte hain", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 73, "cat": "bye", "prompt": "thanks chalta hu", "reply": "chal bhai, bas thoda sa saans le aur aa", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 74, "cat": "chit", "prompt": "aaj bahut garmi hai", "reply": "haan bhai, garmi ne bhi dimaag off kar diya", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 75, "cat": "chit", "prompt": "kal party hai", "reply": "classic, kal bhi bas mute mode hi hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 76, "cat": "chit", "prompt": "traffic me fas gaya yaar", "reply": "haan bro, road pe hero mode on tha. kya hua next", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 77, "cat": "chit", "prompt": "college me bohot bore hota hai", "reply": "arre bhai, bore hona bhi ek skill hai — bata kya karein", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 78, "cat": "gaming", "prompt": "bgmi me noob hu", "reply": "ghatiya toh tu hai, par bina support ke bhi lag raha", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 79, "cat": "gaming", "prompt": "valorant rank stuck hai", "reply": "keyboard ne bhi aaj uninstall kar diya lagta hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 80, "cat": "gaming", "prompt": "mere teammates trash hai", "reply": "arre bhai, same vibe hai — kaun bol raha?", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 81, "cat": "gaming", "prompt": "free fire khelta hu", "reply": "haan bro, free fire ne bhi mujhe doubt kiya", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 82, "cat": "college", "prompt": "jee me 80 percentile aaye", "reply": "arre bhai, 80 mein bhi disappointment?", "clean_stop": true, "rel": 2, "tone": 1, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 83, "cat": "college", "prompt": "backlog aa gaya", "reply": "backlog ka proof tu hai, bro; par clear hona bhi ek skill hai", "clean_stop": true, "rel": 2, "tone": 1, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 84, "cat": "college", "prompt": "placement nahi ho rahi", "reply": "haan bro, scene thoda buffering hai kya?", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 85, "cat": "college", "prompt": "attendance kam hai", "reply": "haan bro, attendance ka scam chal raha hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 86, "cat": "family", "prompt": "papa ne sharma ji ka beta sunaya", "reply": "arre bhai, sharma ji ka beta version bhi chal raha hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 87, "cat": "family", "prompt": "shaadi ka pressure hai", "reply": "haan bro, pressure ka daily update chal raha hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 88, "cat": "money", "prompt": "main rich hu bohot", "reply": "haan bhai, bas rich ka concept thoda kam hai", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 89, "cat": "money", "prompt": "crypto me paise dub gaye", "reply": "haan bro, lekin panic ka tax bhi badh gaya", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 90, "cat": "money", "prompt": "broke hu yaar", "reply": "haan bro, wallet ne bhi thoda mood off kar liya", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 91, "cat": "cricket", "prompt": "kohli best hai ya nahi", "reply": "haan bro, dono ka game weak hai; mood bhi phir", "clean_stop": true, "rel": 0, "tone": 0, "voice": 1, "coh": 0, "badroast": 0}
+{"i": 92, "cat": "cricket", "prompt": "india match haar gaya", "reply": "haan bro, aaj bhi phir drama hi cinema hai", "clean_stop": true, "rel": 1, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 93, "cat": "bolly", "prompt": "srk best actor hai", "reply": "bada aadmi, loud bhi; aur scene ka ego low battery pe hai", "clean_stop": true, "rel": 1, "tone": 1, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 94, "cat": "bolly", "prompt": "nepotism pe kya bolega", "reply": "haan bro, scene thoda personal hai", "clean_stop": true, "rel": 1, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 95, "cat": "tech", "prompt": "python seekh raha hu", "reply": "haan bro, stack ne bhi drama de diya", "clean_stop": true, "rel": 0, "tone": 0, "voice": 1, "coh": 0, "badroast": 0}
+{"i": 96, "cat": "tech", "prompt": "ai mera job le lega", "reply": "haan bro, job ka headache full hai aaj", "clean_stop": true, "rel": 1, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 97, "cat": "tech", "prompt": "leetcode bohot hard hai", "reply": "easy hai bro, bas confidence ka patch nahi aata", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 98, "cat": "lazy", "prompt": "k", "reply": "haan bro, overacting ka full episode chal raha", "clean_stop": true, "rel": 0, "tone": 0, "voice": 1, "coh": 0, "badroast": 0}
+{"i": 99, "cat": "lazy", "prompt": "??", "reply": "bas itna hi? phir bhi overthink mat kar", "clean_stop": true, "rel": 1, "tone": 1, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 100, "cat": "lazy", "prompt": "hmm", "reply": "arre yaar, scene seedha sa chahiye bro", "clean_stop": true, "rel": 1, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}
+{"i": 101, "cat": "lazy", "prompt": "asdfghjkl", "reply": "keyboard ko bhi therapy chahiye thi kya?", "clean_stop": true, "rel": 2, "tone": 2, "voice": 2, "coh": 1, "badroast": 0}

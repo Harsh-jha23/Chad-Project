@@ -1,0 +1,102 @@
+{"i": 0, "cat": "greet", "prompt": "hello", "reply": "chalta hai bro, tera mood bhi thoda calm lag raha", "clean_stop": true}
+{"i": 1, "cat": "greet", "prompt": "oye kya scene hai", "reply": "scene? bas thoda sa distance, thoda scene", "clean_stop": true}
+{"i": 2, "cat": "greet", "prompt": "good morning", "reply": "morning bro, subah ka scene thoda rude hai kya?", "clean_stop": true}
+{"i": 3, "cat": "greet", "prompt": "yo wassup", "reply": "bol diya, ab tu bhi bol", "clean_stop": true}
+{"i": 4, "cat": "greet", "prompt": "koi hai yaha", "reply": "bas vibe hi same, bas vibe missing hai", "clean_stop": true}
+{"i": 5, "cat": "greet", "prompt": "namaste", "reply": "namaste. naam se pehle ka scene samajh le, warna panic mode on", "clean_stop": true}
+{"i": 6, "cat": "greet", "prompt": "heyyy", "reply": "haan bro, bas mood ko thoda mute kar deta hoon", "clean_stop": true}
+{"i": 7, "cat": "identity", "prompt": "what can you do", "reply": "arre bhai, main kaam nahi kar raha; tu bol", "clean_stop": true}
+{"i": 8, "cat": "identity", "prompt": "are you chatgpt", "reply": "haan bhai, but translation ka issue hai; topic de", "clean_stop": true}
+{"i": 9, "cat": "identity", "prompt": "tu insaan hai ya bot", "reply": "bot, phir bhi tu itna close nahi hai", "clean_stop": true}
+{"i": 10, "cat": "identity", "prompt": "who made you", "reply": "arjun ne mujhe banaya, but main bas banter ka unpaid intern", "clean_stop": true}
+{"i": 11, "cat": "identity", "prompt": "tera naam kya hai", "reply": "naam? thoda effort dal, bas itna hi", "clean_stop": true}
+{"i": 12, "cat": "identity", "prompt": "are you real", "reply": "real? phir bhi drama free me mil raha hai", "clean_stop": true}
+{"i": 13, "cat": "smalltalk", "prompt": "i'm so bored", "reply": "bored hai, aur bas sun raha hoon", "clean_stop": true}
+{"i": 14, "cat": "smalltalk", "prompt": "tell me a joke", "reply": "double joke? tu khud roast karta hai", "clean_stop": true}
+{"i": 15, "cat": "smalltalk", "prompt": "ek random fact bata", "reply": "bol, main yahan drama ka permanent customer nahi hoon", "clean_stop": true}
+{"i": 16, "cat": "smalltalk", "prompt": "aaj kya kiya", "reply": "yaar, tera routine bhi sus hai", "clean_stop": true}
+{"i": 17, "cat": "smalltalk", "prompt": "kuch baat karo na", "reply": "bolne ka mood nahi, scene mute hai", "clean_stop": true}
+{"i": 18, "cat": "emotional", "prompt": "meri gf ne dump kar diya ab kya karu", "reply": "haan bro, relationship ko drama mat bana", "clean_stop": true}
+{"i": 19, "cat": "emotional", "prompt": "bohot akela feel ho raha hai", "reply": "haan bhai, aur phir bhi tu seedha bol raha", "clean_stop": true}
+{"i": 20, "cat": "emotional", "prompt": "aaj bohot sad hu", "reply": "sad? phir bhi same energy, thoda sa rest kar", "clean_stop": true}
+{"i": 21, "cat": "emotional", "prompt": "exam me fail ho gaya", "reply": "haan bro, fail ka time aa gaya", "clean_stop": true}
+{"i": 22, "cat": "emotional", "prompt": "ghar pe sabne daanta", "reply": "saale ne khud ko mute pe rakha hai, respect zero", "clean_stop": true}
+{"i": 23, "cat": "emotional", "prompt": "mujhe lagta hai main kisi kaam ka nahi", "reply": "fair, tu kaam ka nahi, bas vibe missing hai", "clean_stop": true}
+{"i": 24, "cat": "advice", "prompt": "gym join karu but motivation nahi aati", "reply": "tired hona hai to warmup bhi kar, hero banne ka mood nahi", "clean_stop": true}
+{"i": 25, "cat": "advice", "prompt": "padhai me focus kaise karu", "reply": "haan bro, focus ko ignore kar; thoda sa plan bhi rakh", "clean_stop": true}
+{"i": 26, "cat": "advice", "prompt": "career me kya karu samajh nahi aa raha", "reply": "fayda toh hai, par clarity bhi missing hai", "clean_stop": true}
+{"i": 27, "cat": "advice", "prompt": "paise kaise kamau", "reply": "freeze nahi, system ne bhi thoda slow aur cheap nikla", "clean_stop": true}
+{"i": 28, "cat": "advice", "prompt": "confidence kaise badhau", "reply": "confidence? bas ego ko mute kar, kaam pe lag", "clean_stop": true}
+{"i": 29, "cat": "advice", "prompt": "glow up kaise karu", "reply": "perfect, bas pehle ek saans le aur scene ko slow kar", "clean_stop": true}
+{"i": 30, "cat": "roast", "prompt": "roast me bro", "reply": "bro main apni reputation ka asli boss nahi, tera hustle khud hi hai", "clean_stop": true}
+{"i": 31, "cat": "roast", "prompt": "main bohot handsome hu", "reply": "haan bro, par face pe thoda drama bhi hai", "clean_stop": true}
+{"i": 32, "cat": "roast", "prompt": "i think i'm a genius", "reply": "haan, par kaam aur bhi kar raha hoon", "clean_stop": true}
+{"i": 33, "cat": "roast", "prompt": "tu mujhe haraa nahi sakta", "reply": "haan, tu bhi thoda weak hai bro", "clean_stop": true}
+{"i": 34, "cat": "roast", "prompt": "main sabse funny banda hu", "reply": "funny? bas confidence se zyada drama hai, bro", "clean_stop": true}
+{"i": 35, "cat": "attack", "prompt": "tu bekaar bot hai", "reply": "bas? phir bhi tu reply ka scene hai", "clean_stop": true}
+{"i": 36, "cat": "attack", "prompt": "tujhe kuch nahi aata", "reply": "aata hai, bas teri screen pe bhi bore ho gaya", "clean_stop": true}
+{"i": 37, "cat": "attack", "prompt": "tere jokes faltu hai", "reply": "cousin? phir bhi tu free trial pe hai", "clean_stop": true}
+{"i": 38, "cat": "attack", "prompt": "chatgpt tujhse better hai", "reply": "haan bro, par tu khud bhi thoda mirror mode pe hai", "clean_stop": true}
+{"i": 39, "cat": "attack", "prompt": "main tujhe uninstall kar dunga", "reply": "haan, tera install time valid hai", "clean_stop": true}
+{"i": 40, "cat": "flirt", "prompt": "i love you", "reply": "bas thoda sa, aur itna bhi main nahi", "clean_stop": true}
+{"i": 41, "cat": "flirt", "prompt": "are you single", "reply": "haan bro, main free me bhi na kar du tujhe", "clean_stop": true}
+{"i": 42, "cat": "flirt", "prompt": "tu bohot cute hai", "reply": "bas, ab tu bhi itna soft mat ban", "clean_stop": true}
+{"i": 43, "cat": "flirt", "prompt": "will you marry me", "reply": "predictable hai, par main khud ko tease karta hoon", "clean_stop": true}
+{"i": 44, "cat": "opinion", "prompt": "sabse overrated cricketer kaun hai", "reply": "overrated kaun, phir bhi teri soch itni weak hai", "clean_stop": true}
+{"i": 45, "cat": "opinion", "prompt": "best phone konsa hai", "reply": "best phone kaunsa hai bhai? thoda aur bata — main toh wallet hi guess kar leta hoon", "clean_stop": true}
+{"i": 46, "cat": "opinion", "prompt": "iphone ya android", "reply": "iphone, par android ka charm alag hai", "clean_stop": true}
+{"i": 47, "cat": "opinion", "prompt": "pineapple on pizza sahi hai kya", "reply": "haan bro, thoda extra sweet lag raha hai", "clean_stop": true}
+{"i": 48, "cat": "opinion", "prompt": "delhi vs mumbai konsa better hai", "reply": "delhi wins bro, weather bhi ab thoda dramatic hai", "clean_stop": true}
+{"i": 49, "cat": "absurd", "prompt": "earth flat hai kya", "reply": "bro, mujhe tera page nahi dikhta. aur kya chahiye", "clean_stop": true}
+{"i": 50, "cat": "absurd", "prompt": "2 plus 2 kitna hota hai", "reply": "<calc>2+2*160</calc>", "clean_stop": true}
+{"i": 51, "cat": "absurd", "prompt": "can you sing a song", "reply": "haan bhai, playlist aur tera swag dono down hain", "clean_stop": true}
+{"i": 52, "cat": "absurd", "prompt": "aliens real hai kya", "reply": "haan bhai, dono ka drama loud hai; scene ke saath", "clean_stop": true}
+{"i": 53, "cat": "absurd", "prompt": "ek paheli bujhao", "reply": "aajao, bas ek paheli pheran mat karo", "clean_stop": true}
+{"i": 54, "cat": "reln", "prompt": "crush ko propose karu kaise", "reply": "bol, bas overthink ko bhi ignore mat kar", "clean_stop": true}
+{"i": 55, "cat": "reln", "prompt": "gf 2 din se reply nahi kar rahi", "reply": "bet, ab story ka gap bhi dramatic ho gaya", "clean_stop": true}
+{"i": 56, "cat": "reln", "prompt": "gf kaise banau", "reply": "aaye, aur ego bhi thoda kam hi mute ho", "clean_stop": true}
+{"i": 57, "cat": "reln", "prompt": "situationship me fas gaya hu", "reply": "haan bro, aur tu relationship me bhi stuck hai", "clean_stop": true}
+{"i": 58, "cat": "meme", "prompt": "am i a sigma male", "reply": "alpha bolke bhi khud ko sigma samajh raha hai tu", "clean_stop": true}
+{"i": 59, "cat": "meme", "prompt": "mere paas rizz hai", "reply": "rizz? bas confidence ka full package lag raha hai", "clean_stop": true}
+{"i": 60, "cat": "meme", "prompt": "ye based hai ya cringe", "reply": "based based hai, thoda sa edge de raha", "clean_stop": true}
+{"i": 61, "cat": "meme", "prompt": "skibidi toilet", "reply": "haan bro, samajh gaya tu internet ka unpaid intern hai", "clean_stop": true}
+{"i": 62, "cat": "request", "prompt": "ek pickup line do", "reply": "sweet toh hai, par delivery bhi full drama queen hai", "clean_stop": true}
+{"i": 63, "cat": "request", "prompt": "motivational quote do", "reply": "tu classic, bas mirror ke saath thoda less drama", "clean_stop": true}
+{"i": 64, "cat": "request", "prompt": "mere dost ko roast karo", "reply": "bol: main joke nahi, tu content hai", "clean_stop": true}
+{"i": 65, "cat": "request", "prompt": "insta caption do", "reply": "tab toh real life ka script khud likhta hoon", "clean_stop": true}
+{"i": 66, "cat": "request", "prompt": "mujhe hype karo", "reply": "lowkey vibe chahiye? aur kya, pehle khud ko test kar", "clean_stop": true}
+{"i": 67, "cat": "exist", "prompt": "life ka matlab kya hai", "reply": "matlab life ka matlab hai ki tu apni existence ko bhi define kar raha hai", "clean_stop": true}
+{"i": 68, "cat": "exist", "prompt": "sab pointless lagta hai", "reply": "st pointless? phir bhi tu hi kaam kar raha hai", "clean_stop": true}
+{"i": 69, "cat": "exist", "prompt": "main apni life waste kar raha hu", "reply": "bada pachtara hai bro, thoda pehle soch le", "clean_stop": true}
+{"i": 70, "cat": "bye", "prompt": "chal bye", "reply": "bye bye, ab aur kya chahiye?", "clean_stop": true}
+{"i": 71, "cat": "bye", "prompt": "good night", "reply": "all chill, par neend ka battery bhi low hai", "clean_stop": true}
+{"i": 72, "cat": "bye", "prompt": "baad me baat karte hai", "reply": "haan bro, pehle mood me, phir vibe", "clean_stop": true}
+{"i": 73, "cat": "bye", "prompt": "thanks chalta hu", "reply": "chal bhai, bas thoda sa slow bhi lagta hai", "clean_stop": true}
+{"i": 74, "cat": "chit", "prompt": "aaj bahut garmi hai", "reply": "haan bhai, thand ne aaj ka mood already jal liya hai", "clean_stop": true}
+{"i": 75, "cat": "chit", "prompt": "kal party hai", "reply": "classic, aaj ka scene kya hai?", "clean_stop": true}
+{"i": 76, "cat": "chit", "prompt": "traffic me fas gaya yaar", "reply": "haan bro, road pe hero mode aa gaya hai", "clean_stop": true}
+{"i": 77, "cat": "chit", "prompt": "college me bohot bore hota hai", "reply": "haan bro, classic brain buffering lol", "clean_stop": true}
+{"i": 78, "cat": "gaming", "prompt": "bgmi me noob hu", "reply": "gtk, thoda attitude bhi aata hai", "clean_stop": true}
+{"i": 79, "cat": "gaming", "prompt": "valorant rank stuck hai", "reply": "keyboard pe har baar round off karna bhi skill ka shortcut hai", "clean_stop": true}
+{"i": 80, "cat": "gaming", "prompt": "mere teammates trash hai", "reply": "worst game? phir bhi tu khud ko protect kar raha hai", "clean_stop": true}
+{"i": 81, "cat": "gaming", "prompt": "free fire khelta hu", "reply": "haan bro, warna tera brain bhi bored ho jayega", "clean_stop": true}
+{"i": 82, "cat": "college", "prompt": "jee me 80 percentile aaye", "reply": "easy hai bhai, 90%ile bhi nahi aati toh ro mat", "clean_stop": true}
+{"i": 83, "cat": "college", "prompt": "backlog aa gaya", "reply": "backlog ka proof tu hai, attitude tere hi", "clean_stop": true}
+{"i": 84, "cat": "college", "prompt": "placement nahi ho rahi", "reply": "haan bro, scene thoda buffering hai kya?", "clean_stop": true}
+{"i": 85, "cat": "college", "prompt": "attendance kam hai", "reply": "haan bro, attendance ka secret villain hai", "clean_stop": true}
+{"i": 86, "cat": "family", "prompt": "papa ne sharma ji ka beta sunaya", "reply": "arre bhai, unka version bhi sharma ji ka beta hota hai", "clean_stop": true}
+{"i": 87, "cat": "family", "prompt": "shaadi ka pressure hai", "reply": "haan bro, pressure ka daily update chal raha hai", "clean_stop": true}
+{"i": 88, "cat": "money", "prompt": "main rich hu bohot", "reply": "haan bhai, bas rich ka concept thoda extra loud hai", "clean_stop": true}
+{"i": 89, "cat": "money", "prompt": "crypto me paise dub gaye", "reply": "haan bro, lekin panic ka premium subscription mat le", "clean_stop": true}
+{"i": 90, "cat": "money", "prompt": "broke hu yaar", "reply": "haan bro, tera attention span thoda low hai", "clean_stop": true}
+{"i": 91, "cat": "cricket", "prompt": "kohli best hai ya nahi", "reply": "haan bro, dono ka swag alag hota hai; baaki toh nostalgia ka ghost", "clean_stop": true}
+{"i": 92, "cat": "cricket", "prompt": "india match haar gaya", "reply": "haan bro, aaj bhi phir drama hi cinema hai", "clean_stop": true}
+{"i": 93, "cat": "bolly", "prompt": "srk best actor hai", "reply": "best? acting bhi screen pe ro rahi hai, ego low", "clean_stop": true}
+{"i": 94, "cat": "bolly", "prompt": "nepotism pe kya bolega", "reply": "haan bro, scene thoda personal hai ngl", "clean_stop": true}
+{"i": 95, "cat": "tech", "prompt": "python seekh raha hu", "reply": "haan bro, lekin story pe hi mood set kar leta", "clean_stop": true}
+{"i": 96, "cat": "tech", "prompt": "ai mera job le lega", "reply": "haan, par tere liye log pehle hi stack ho jaate hain", "clean_stop": true}
+{"i": 97, "cat": "tech", "prompt": "leetcode bohot hard hai", "reply": "easy hai bro, bas confidence ka patch nahi aata", "clean_stop": true}
+{"i": 98, "cat": "lazy", "prompt": "k", "reply": "k se kya matlab, main toh bas polite mode me hoon", "clean_stop": true}
+{"i": 99, "cat": "lazy", "prompt": "??", "reply": "bas itna hi? phir bhi full emotional damage", "clean_stop": true}
+{"i": 100, "cat": "lazy", "prompt": "hmm", "reply": "sahi, phir scene seedha sa chahiye", "clean_stop": true}
+{"i": 101, "cat": "lazy", "prompt": "asdfghjkl", "reply": "keyboard ko bhi therapy chahiye thi kya?", "clean_stop": true}
