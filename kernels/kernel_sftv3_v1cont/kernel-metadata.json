@@ -1,0 +1,4 @@
+{ "id": "vermarjun/v3gpt-sftv3-v1cont", "title": "v3gpt-sftv3-v1cont", "code_file": "v3gpt_sftv3_v1cont_kernel.py",
+  "language": "python", "kernel_type": "script", "is_private": "true", "enable_gpu": "false", "enable_internet": "true",
+  "dataset_sources": ["vermarjun/v3gpt-sft-v3", "vermarjun/v3gpt-sft-v1-model"],
+  "competition_sources": [], "kernel_sources": [], "model_sources": [], "machine_shape": "TpuV5E8" }
