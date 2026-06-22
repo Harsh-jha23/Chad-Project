@@ -1,0 +1,5 @@
+{ "id": "vermarjun/v3gpt-dpo", "title": "v3gpt-dpo", "code_file": "v3gpt_dpo_kernel.py",
+  "language": "python", "kernel_type": "script", "is_private": "true",
+  "enable_gpu": "true", "enable_internet": "true", "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["vermarjun/v3gpt-dpo-pairs", "vermarjun/v3gpt-sftv4-3-model"],
+  "competition_sources": [], "kernel_sources": [], "model_sources": [] }
