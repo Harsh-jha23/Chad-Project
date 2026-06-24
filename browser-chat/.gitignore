@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+*.log
+
+# Model weights are large (125 MB) — over GitHub's 100 MB limit.
+# They are deployed via the Vercel CLI (which bundles public/) or hosted on
+# the HF Hub; regenerate locally with scripts/export/*.py.
+public/models/

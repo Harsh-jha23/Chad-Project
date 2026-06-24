@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <title>chad · runs in your browser</title>
+    <meta name="description" content="A 100M-param Hinglish model running 100% in your browser. No server, no signup." />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="logo">⚡</span>
+          <div>
+            <h1>chad</h1>
+            <p class="tag">100M params · running <b>in your browser</b></p>
+          </div>
+        </div>
+        <div class="status" id="status">
+          <span class="dot" id="dot"></span>
+          <span id="statusText">starting…</span>
+        </div>
+      </header>
+
+      <main class="chat" id="chat">
+        <div class="boot" id="boot">
+          <div class="boot-card">
+            <h2>chad downloads once, then runs offline</h2>
+            <p>
+              First load fetches the model (~125&nbsp;MB) into your browser cache.
+              After that it runs fully on your device — no server, nothing leaves your machine.
+            </p>
+            <div id="caps"></div>
+            <div class="progress" id="progressWrap" hidden>
+              <div class="bar"><div class="fill" id="progressFill"></div></div>
+              <div class="progress-label" id="progressLabel"></div>
+            </div>
+            <button id="loadBtn" class="primary">Load chad</button>
+            <p class="fineprint" id="bootHint">Runs on-device in your browser. First load is a ~125&nbsp;MB download (cached after).</p>
+          </div>
+        </div>
+      </main>
+
+      <form class="composer" id="composer" hidden>
+        <textarea id="input" rows="1" placeholder="bol kya bolna hai…" autocomplete="off"></textarea>
+        <button type="submit" id="send" class="primary" disabled>Send</button>
+        <button type="button" id="stop" class="ghost" hidden>Stop</button>
+      </form>
+
+      <div class="footer">
+        <button id="resetBtn" class="link">new chat</button>
+        <span class="sep">·</span>
+        <span id="deviceBadge" class="badge">—</span>
+        <span class="sep">·</span>
+        <span class="muted">trouble? open in Chrome/Safari on a phone or laptop</span>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
