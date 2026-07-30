@@ -5,6 +5,7 @@ plus coherence. DeepSeek-v4-flash, batched id-keyed JSON, structured.
     .venv/bin/python scripts/judge_sft_v2.py
 """
 
+import os
 import json
 import re
 from collections import defaultdict
@@ -17,7 +18,11 @@ ROOT = Path(__file__).resolve().parent.parent
 EVDIR = ROOT / "evals" / (sys.argv[1] if len(sys.argv) > 1 else "sft_v2_100")
 RES = EVDIR / "results.jsonl"
 OUT = EVDIR
-DS_KEY = "***OPENCODE_KEY_REMOVED***"
+DS_KEY = os.environ.get("OPENCODE_API_KEY", "")
+if not DS_KEY:
+    raise SystemExit(
+        "OPENCODE_API_KEY is not set. Put it in .env or export it - never hardcode keys."
+    )
 
 SYS = """You are a strict evaluator of "chad", a savage Hinglish roast chatbot. You will get numbered (USER, REPLY) pairs.
 Score each REPLY on three axes and return ONLY a JSON object keyed by the pair number:

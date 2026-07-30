@@ -5,6 +5,7 @@ the shared system prompt -> Sample (eyeball conversations) -> Full run (per_case
 conversations/case, resumable) -> inspect. Run after gen_cases.py.
 """
 
+import os
 import json
 from pathlib import Path
 
@@ -21,7 +22,11 @@ def call_fn(system, user):
     return r.json()["choices"][0]["message"]["content"]''',
 
     "deepseek": '''import httpx                                  # deepseek-v4-flash via opencode go (thinking OFF!)
-DS_KEY = "***OPENCODE_KEY_REMOVED***"
+DS_KEY = os.environ.get("OPENCODE_API_KEY", "")
+if not DS_KEY:
+    raise SystemExit(
+        "OPENCODE_API_KEY is not set. Put it in .env or export it - never hardcode keys."
+    )
 def call_fn(system, user):
     r = httpx.post("https://opencode.ai/zen/go/v1/chat/completions", timeout=240,
         headers={"Authorization": f"Bearer {DS_KEY}"},

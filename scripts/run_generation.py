@@ -12,6 +12,7 @@ have retry/backoff for an unattended multi-hour run. A round that makes NO progr
 from __future__ import annotations
 
 import argparse
+import os
 import json
 import sys
 import time
@@ -25,7 +26,11 @@ import generate_lib as G
 
 GEN = ROOT / "data/processed/sft_v2_humor/generation"
 SYSTEM = (GEN / "system_prompt.md").read_text(encoding="utf-8")
-DS_KEY = "***OPENCODE_KEY_REMOVED***"
+DS_KEY = os.environ.get("OPENCODE_API_KEY", "")
+if not DS_KEY:
+    raise SystemExit(
+        "OPENCODE_API_KEY is not set. Put it in .env or export it - never hardcode keys."
+    )
 
 
 def _retry(fn, tries=4, base=2.0):

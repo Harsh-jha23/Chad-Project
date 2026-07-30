@@ -1,0 +1,94 @@
+#!/usr/bin/env bash
+#
+# Blocks commits that contain hardcoded credentials.
+#
+# Why this exists: on 2026-06-19 an OpenCode Zen API key was hardcoded as
+# `DS_KEY = "sk-..."` in 14 .py/.ipynb files and pushed to this PUBLIC repo.
+# It was scraped and used to drain the account's credits on 2026-07-22 and
+# 2026-07-27. .gitignore could not prevent it -- the key was in source files,
+# not in .env. This hook scans STAGED CONTENT, so it catches that case.
+#
+# Enabled via:  git config core.hooksPath .githooks
+# Emergency bypass (avoid): git commit --no-verify
+#
+set -uo pipefail
+
+RED=$'\033[31m'; YEL=$'\033[33m'; BOLD=$'\033[1m'; OFF=$'\033[0m'
+
+# Only look at lines being ADDED, in added/copied/modified files.
+added="$(git diff --cached --diff-filter=ACM -U0 | grep -E '^\+' | grep -vE '^\+\+\+' || true)"
+[ -z "$added" ] && exit 0
+
+# High-confidence credential shapes.
+patterns=(
+  'sk-[A-Za-z0-9_-]{20,}'            # OpenAI / OpenCode Zen / DeepSeek style
+  'sk-ant-[A-Za-z0-9_-]{20,}'        # Anthropic
+  'ghp_[A-Za-z0-9]{30,}'             # GitHub PAT (classic)
+  'gho_[A-Za-z0-9]{30,}'             # GitHub OAuth
+  'github_pat_[A-Za-z0-9_]{30,}'     # GitHub PAT (fine-grained)
+  'AIza[A-Za-z0-9_-]{30,}'           # Google API
+  'hf_[A-Za-z0-9]{30,}'              # HuggingFace
+  'gsk_[A-Za-z0-9]{30,}'             # Groq
+  'xox[baprs]-[A-Za-z0-9-]{10,}'     # Slack
+  'AKIA[0-9A-Z]{16}'                 # AWS access key id
+  '-----BEGIN [A-Z ]*PRIVATE KEY-----'
+)
+
+# Obvious non-secrets: placeholders, examples, and the redaction marker.
+is_placeholder() {
+  printf '%s' "$1" | grep -qiE 'your_|example|placeholder|redacted|removed|dummy|fake|test|xxxx|<[^>]+>|\$\{|os\.environ|getenv|process\.env'
+}
+
+hits=0
+for pat in "${patterns[@]}"; do
+  while IFS= read -r line; do
+    [ -z "$line" ] && continue
+    is_placeholder "$line" && continue
+    if [ "$hits" -eq 0 ]; then
+      printf '%s%sBLOCKED: possible hardcoded secret in staged changes%s\n\n' "$RED" "$BOLD" "$OFF"
+    fi
+    # Show the match, not the whole secret.
+    masked="$(printf '%s' "$line" | sed -E "s/($pat)/\1/" | cut -c1-100 | sed -E 's/(sk-[A-Za-z0-9_-]{6})[A-Za-z0-9_-]+/\1***REDACTED***/g')"
+    printf '  %s\n' "$masked"
+    hits=$((hits + 1))
+  done < <(printf '%s\n' "$added" | grep -E -e "$pat" || true)
+done
+
+# Never let a real .env file in, regardless of .gitignore state.
+while IFS= read -r f; do
+  case "$(basename "$f")" in
+    .env|.env.*)
+      [ "$(basename "$f")" = ".env.example" ] && continue
+      printf '%s%sBLOCKED: refusing to commit %s%s\n' "$RED" "$BOLD" "$f" "$OFF"
+      hits=$((hits + 1))
+      ;;
+  esac
+done < <(git diff --cached --name-only --diff-filter=ACM)
+
+# If gitleaks is installed, use it as a second opinion.
+if command -v gitleaks >/dev/null 2>&1; then
+  if ! gitleaks protect --staged --no-banner --redact >/dev/null 2>&1; then
+    printf '%s%sBLOCKED: gitleaks flagged the staged changes%s\n' "$RED" "$BOLD" "$OFF"
+    gitleaks protect --staged --no-banner --redact 2>&1 | tail -20
+    hits=$((hits + 1))
+  fi
+fi
+
+if [ "$hits" -gt 0 ]; then
+  cat <<EOF
+
+${YEL}Load secrets from the environment instead:${OFF}
+
+    import os
+    DS_KEY = os.environ.get("OPENCODE_API_KEY", "")
+    if not DS_KEY:
+        raise SystemExit("OPENCODE_API_KEY is not set")
+
+Put the real value in .env (already gitignored) and document the name in .env.example.
+
+If this is genuinely a false positive: git commit --no-verify
+EOF
+  exit 1
+fi
+
+exit 0

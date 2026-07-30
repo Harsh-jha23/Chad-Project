@@ -4,6 +4,7 @@ visible, and writes dpo/pairs/test_pairs.jsonl.
 
     .venv/bin/python dpo/test_pipeline.py
 """
+import os
 import json, sys
 from pathlib import Path
 
@@ -15,7 +16,11 @@ import httpx
 CKPT = str(ROOT / "sft_v4_final" / "best (1).pt")
 JUDGE = (ROOT / "dpo" / "judge_dpo_savage.md").read_text()
 OUT = ROOT / "dpo" / "pairs" / "test_pairs.jsonl"; OUT.parent.mkdir(parents=True, exist_ok=True)
-DS_KEY = "***OPENCODE_KEY_REMOVED***"
+DS_KEY = os.environ.get("OPENCODE_API_KEY", "")
+if not DS_KEY:
+    raise SystemExit(
+        "OPENCODE_API_KEY is not set. Put it in .env or export it - never hardcode keys."
+    )
 
 # judge = gpt-5.4-mini codex (non-thinking), deepseek-v4-flash fallback
 def call_fn(system, user):

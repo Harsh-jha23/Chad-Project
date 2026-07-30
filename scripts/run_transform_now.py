@@ -3,6 +3,7 @@
 Writes per working model: transformed.jsonl + side_by_side.md (raw vs chad).
 """
 
+import os
 import json
 import subprocess
 import sys
@@ -16,7 +17,11 @@ import transform_lib as T
 ROOT = Path("data/processed/sft_v2_humor/transformation")
 SYSTEM = (ROOT / "system_prompt.md").read_text(encoding="utf-8")
 N = 50
-DS_KEY = "***OPENCODE_KEY_REMOVED***"
+DS_KEY = os.environ.get("OPENCODE_API_KEY", "")
+if not DS_KEY:
+    raise SystemExit(
+        "OPENCODE_API_KEY is not set. Put it in .env or export it - never hardcode keys."
+    )
 
 
 def codex(system, user):

@@ -4,6 +4,7 @@ Position-randomized to kill order bias; DeepSeek picks the better chad reply
 
     .venv/bin/python scripts/compare_v2_ab.py
 """
+import os
 import json, re
 from pathlib import Path
 import httpx
@@ -11,7 +12,11 @@ import httpx
 ROOT = Path(__file__).resolve().parent.parent
 BASE = ROOT / "evals" / "sft_v2_100"             # base->v2 (original run)
 V1V2 = ROOT / "evals" / "sft_v2_100_v1_to_v2"
-DS_KEY = "***OPENCODE_KEY_REMOVED***"
+DS_KEY = os.environ.get("OPENCODE_API_KEY", "")
+if not DS_KEY:
+    raise SystemExit(
+        "OPENCODE_API_KEY is not set. Put it in .env or export it - never hardcode keys."
+    )
 
 def load(d):
     return {json.loads(l)["i"]: json.loads(l) for l in (d / "results.jsonl").open(encoding="utf-8") if l.strip()}

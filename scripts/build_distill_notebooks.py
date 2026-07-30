@@ -5,6 +5,7 @@ notebook layout. Run after build_distill_subset.py.
     .venv/bin/python scripts/build_distill_notebooks.py
 """
 
+import os
 import json
 from pathlib import Path
 
@@ -21,7 +22,11 @@ def call_fn(system, user):
     return r.json()["choices"][0]["message"]["content"]''',
 
     "deepseek": '''import httpx                                  # deepseek-v4-flash via opencode go (thinking OFF) - reliable bulk engine
-DS_KEY = "***OPENCODE_KEY_REMOVED***"
+DS_KEY = os.environ.get("OPENCODE_API_KEY", "")
+if not DS_KEY:
+    raise SystemExit(
+        "OPENCODE_API_KEY is not set. Put it in .env or export it - never hardcode keys."
+    )
 def call_fn(system, user):
     r = httpx.post("https://opencode.ai/zen/go/v1/chat/completions", timeout=180,
         headers={"Authorization": f"Bearer {DS_KEY}"},

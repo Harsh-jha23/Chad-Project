@@ -6,6 +6,7 @@ rel/coh are comparable to the old judge; tone/voice/badroast are v4-specific.
     .venv/bin/python scripts/judge_sft_v4.py sft_v2_100_base_to_v4
 """
 
+import os
 import json
 import re
 import sys
@@ -17,7 +18,11 @@ import httpx
 ROOT = Path(__file__).resolve().parent.parent
 EVDIR = ROOT / "evals" / (sys.argv[1] if len(sys.argv) > 1 else "sft_v2_100_base_to_v4")
 RES = EVDIR / "results.jsonl"
-DS_KEY = "***OPENCODE_KEY_REMOVED***"
+DS_KEY = os.environ.get("OPENCODE_API_KEY", "")
+if not DS_KEY:
+    raise SystemExit(
+        "OPENCODE_API_KEY is not set. Put it in .env or export it - never hardcode keys."
+    )
 
 SYS = """You evaluate "Chad", a chill, effortlessly-cool Gen-Z Hinglish (romanized hindi + english) chat companion. His CORE RULE is MATCH THE USER'S ENERGY: gentle/warm when the user is sad, lonely or venting; hyped when they're excited; SAVAGE only when the user invites a roast or is being cocky/hostile; chill and friendly for plain greetings and smalltalk. He is funny with attitude, but he is NOT a roast-everything machine, NOT a generic helpful assistant, and NOT a cocky try-hard.
 

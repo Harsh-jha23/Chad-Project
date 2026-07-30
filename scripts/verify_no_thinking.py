@@ -11,6 +11,7 @@ Signals checked, per model:
     .venv/bin/python scripts/verify_no_thinking.py
 """
 
+import os
 import json
 import time
 from pathlib import Path
@@ -19,7 +20,11 @@ import httpx
 
 GEN = Path("data/processed/sft_v2_humor/generation")
 SYSTEM = (GEN / "system_prompt.md").read_text(encoding="utf-8")
-DS_KEY = "***OPENCODE_KEY_REMOVED***"
+DS_KEY = os.environ.get("OPENCODE_API_KEY", "")
+if not DS_KEY:
+    raise SystemExit(
+        "OPENCODE_API_KEY is not set. Put it in .env or export it - never hardcode keys."
+    )
 
 # A long, realistic generation user-turn (mirrors generate_lib.gen_block).
 USER = """TOPIC: study motivation
