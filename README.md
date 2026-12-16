@@ -41,10 +41,6 @@ Reddit + HF Hinglish  ->  clean + dedup  ->  4.13B token corpus  ->  pretrain (b
 
 The full writeup is in `docs/`, numbered 01 through 11, from architecture to limitations.
 
-## Where the weights and data are
-
-Everything is on HuggingFace under `vermarjun`:
-- Model: [`vermarjun/chad`](https://huggingface.co/vermarjun/chad), the base plus every SFT and DPO checkpoint and the transformers ready exports.
 - Datasets: [`chad-pretrain`](https://huggingface.co/datasets/vermarjun/chad-pretrain), [`chad-sft`](https://huggingface.co/datasets/vermarjun/chad-sft), [`chad-dpo`](https://huggingface.co/datasets/vermarjun/chad-dpo).
 
 ## Versions
