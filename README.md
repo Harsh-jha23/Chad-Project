@@ -41,7 +41,6 @@ Reddit + HF Hinglish  ->  clean + dedup  ->  4.13B token corpus  ->  pretrain (b
 
 The full writeup is in `docs/`, numbered 01 through 11, from architecture to limitations.
 
-- Datasets: [`chad-pretrain`](https://huggingface.co/datasets/vermarjun/chad-pretrain), [`chad-sft`](https://huggingface.co/datasets/vermarjun/chad-sft), [`chad-dpo`](https://huggingface.co/datasets/vermarjun/chad-dpo).
 
 ## Versions
 
