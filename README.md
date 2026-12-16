@@ -2,7 +2,7 @@
 
 A small Hinglish chat model, built from scratch. Chad is a roughly 100M parameter decoder, a hand written tokenizer and a Llama style transformer, pretrained on romanized Hinglish and then fine tuned to talk like a chill Gen Z Indian kid. It runs fully in the browser, no server and no API.
 
-Model on HuggingFace: [`vermarjun/chad`](https://huggingface.co/vermarjun/chad) · Build log: [`docs/`](docs/) · In browser demo: [`chad/`](https://chad.vermarjun.xyz/)
+
 
 ## What this is
 
