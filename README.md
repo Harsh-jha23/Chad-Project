@@ -74,7 +74,7 @@ uv pip install -e ".[dev]"
 .venv/bin/python -m pytest          # model and data tests
 ```
 
-To test a trained version locally, pull a checkpoint from `vermarjun/chad` and open the matching notebook in `notebooks/inference_*.ipynb`. To pick the project back up later, start with [`HANDOFF.md`](HANDOFF.md).
+
 
 ## Privacy
 
