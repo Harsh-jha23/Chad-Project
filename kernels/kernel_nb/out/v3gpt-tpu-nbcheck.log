@@ -1,0 +1,42 @@
+[{"stream_name":"stderr","time":8.867937038,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.867996621,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.868001202,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.868004465,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.697274642,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.697316297,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.697320602,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.697323681,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.04652975,"data":"=== BATCH TPU HARDWARE CHECK ===\n"}
+,{"stream_name":"stdout","time":11.048176497,"data":"\n"}
+,{"stream_name":"stdout","time":11.048218312,"data":"[1] TPU device files (a real TPU exposes /dev/accel* or /dev/vfio):\n"}
+,{"stream_name":"stdout","time":11.05032354,"data":"  /dev/accel* : NONE\n"}
+,{"stream_name":"stdout","time":11.052114314,"data":"  /dev/vfio*  : NONE\n"}
+,{"stream_name":"stdout","time":11.063140688,"data":"  ls /dev | grep -iE accel/tpu/vfio: NONE\n"}
+,{"stream_name":"stdout","time":11.063173116,"data":"\n"}
+,{"stream_name":"stdout","time":11.063178995,"data":"[2] PCI devices mentioning Google/TPU/coprocessor:\n"}
+,{"stream_name":"stdout","time":11.074376086,"data":"  none / lspci unavailable\n"}
+,{"stream_name":"stdout","time":11.075349873,"data":"\n"}
+,{"stream_name":"stdout","time":11.075371218,"data":"[3] Is the GCP metadata server reachable? (this is what libtpu needs)\n"}
+,{"stream_name":"stdout","time":11.076273181,"data":"  curl metadata (3s timeout):\n"}
+,{"stream_name":"stdout","time":11.197781487,"data":"  \n"}
+,{"stream_name":"stdout","time":11.198952809,"data":"\n"}
+,{"stream_name":"stdout","time":11.199130117,"data":"[4] TPU/PJRT/CLOUD/libtpu env vars Kaggle actually set:\n"}
+,{"stream_name":"stdout","time":11.200070255,"data":"   {'CLOUDSDK_CONFIG': '/content/.config', 'CLOUDSDK_PYTHON': 'python3'}\n"}
+,{"stream_name":"stdout","time":11.201298382,"data":"\n"}
+,{"stream_name":"stdout","time":11.201319406,"data":"[5] Is torch_xla preinstalled (like a real TPU VM has)?\n"}
+,{"stream_name":"stdout","time":13.284508487,"data":"  pip show torch_xla: \n"}
+,{"stream_name":"stdout","time":17.320819109,"data":"  torch preinstalled: 2.10.0+cpu\n"}
+,{"stream_name":"stdout","time":17.322026275,"data":"\n"}
+,{"stream_name":"stdout","time":17.322056559,"data":"[6] Kaggle accelerator hints:\n"}
+,{"stream_name":"stdout","time":17.32328661,"data":"  KAGGLE_* env: {'KAGGLE_DATA_PROXY_TOKEN': 'eyJhbGciOiJBMTI4S1ciLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0.-sbzNBDt-NvzVra1T3IYkt1O2kely95EsrYIsmBvolFdyu7t-4fWIQ.oqC9iIRjZvkj4Z8__Hs-aQ.fv9pyz06jCnOyChXRpLv1HlNRv7UCk7ox3V-FjYFL93QBuIX4UXnQUk4T73jGb18M0A5Lf6R1WBc4KC4l-lyStw73XYEBlIbDlF_qHuYizFxF09TW_dkucGl28britnsxhfDKxw_-CYPIANKOINA8xs21gPe6uVMG1M5MtA_EuiCQqcrdqM6XKwUdpM2CvmgGYMZozfB66MRdsYCopv8b1tKaVQbpSAUDvgh87hLDw2Zz2MCS0JcVH7MftzSK0jBYspFhWnfmea50wY3IAxKvN_eNpdUhLON2l6ymnhjN41jygUo-lCn3pTU7FzJkUo_.61Z-LGJP4ml5udKlfJ3zEQ', 'KAGGLE_URL_BASE': 'https://api.kaggle.com', 'KAGGLE_DOCKER_IMAGE': 'gcr.io/kaggle-images/python@sha256:e5452ce6268c2e8345cfe5141f31ca7ff47032aca46a7ea532bbb87481281d0c', 'KAGGLE_KERNEL_INTEGRATIONS': '', 'KAGGLE_DATA_PROXY_PROJECT': 'kaggle-161607', 'KAGGLE_USER_SECRETS_TOKEN': 'eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..QgjzUZGZZwfjonR3EOlbEg.PaSXv01uw9u8Yt12HflMFeBwcbhiCvHffzqH7eGMf3mFo9aFoMverEwu80akB9MGzv-fPotc5I7mnIhZpI6Mvk6KILGotch29Ln_Ml1ZObbaD4vSngL9nhUN9TX7m6nGz4M14DxA-DFpKteNJ2QJrw.pFmRG4h6_vYxlVFGaHMweA', 'KAGGLE_KERNEL_RUN_TYPE': 'Batch', 'KAGGLE_GCP_ZONE': 'us-central1-c', 'KAGGLE_CONTAINER_NAME': 'kaggle_dp8AaYEQdlJF5gnhD6ePdzYuLKxixtjjszHDaCxlI-327852844-webtier', 'KAGGLE_API_V1_TOKEN': '/etc/secrets/kaggle/api-v1-token', 'KAGGLE_GRPC_DATA_PROXY_URL': 'dp.kaggle.net:443', 'KAGGLE_DATA_PROXY_URL': 'https://dp.kaggle.net'}\n"}
+,{"stream_name":"stdout","time":17.324230541,"data":"\n"}
+,{"stream_name":"stdout","time":17.324257584,"data":"=== HARDWARE CHECK DONE ===\n"}
+,{"stream_name":"stderr","time":20.585403141,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":20.585468584,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":20.803334477,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":20.803369428,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":21.609754667,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":21.985146758,"data":"[NbConvertApp] Writing 6322 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":25.0037823,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":26.028228376,"data":"[NbConvertApp] Writing 284995 bytes to __results__.html\n"}
+]

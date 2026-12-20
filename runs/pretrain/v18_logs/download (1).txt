@@ -1,0 +1,409 @@
+14.1s 1 /usr/local/lib/python3.12/site-packages/torch_xla/experimental/gru.py:113: SyntaxWarning: invalid escape sequence '\_'
+14.1s 2 * **h_n**: tensor of shape :math:`(D * \text{num\_layers}, H_{out})` or
+19.2s 3 /usr/local/lib/python3.12/site-packages/torch_xla/__init__.py:258: UserWarning: `tensorflow` can conflict with `torch-xla`. Prefer `tensorflow-cpu` when using PyTorch/XLA. To silence this warning, `pip uninstall -y tensorflow && pip install tensorflow-cpu`. If you are in a notebook environment such as Colab or Kaggle, restart your notebook runtime afterwards.
+19.2s 4 warnings.warn(
+21.0s 5 torch 2.8.0+cpu | torch_xla 2.8.0
+32.9s 6 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+32.9s 7 device = xm.xla_device()
+33.0s 8 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+33.0s 9 device = xm.xla_device()
+33.1s 10 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+33.1s 11 device = xm.xla_device()
+33.1s 12 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+33.1s 13 device = xm.xla_device()
+33.1s 14 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+33.1s 15 device = xm.xla_device()
+33.1s 16 TPU up: device=xla:0 | world=8 | ordinal=0
+33.1s 17 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+33.1s 18 device = xm.xla_device()
+33.1s 19 train=4,001,020,617 tok | val=20,217,236 tok | world=8 | 262,144 tok/step | 15,262 steps
+33.1s 20 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+33.1s 21 device = xm.xla_device()
+33.2s 22 /kaggle/src/script.py:213: DeprecationWarning: Use torch_xla.device instead
+33.2s 23 device = xm.xla_device()
+41.1s 24 params: 123,489,024 total (~123M)
+52.1s 25 iter      0/15262 | train 10.5285 | val 10.5284 | lr 2.00e-06 | 0.2min
+56.5s 26 step 1/20 | loss 10.528 | 15.4s
+85.9s 27 concurrent.futures.process._RemoteTraceback:
+85.9s 28 """
+85.9s 29 Traceback (most recent call last):
+85.9s 30 File "/usr/local/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
+85.9s 31 r = call_item.fn(*call_item.args, **call_item.kwargs)
+85.9s 32 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+85.9s 33 File "/usr/local/lib/python3.12/concurrent/futures/process.py", line 213, in _process_chunk
+85.9s 34 return [fn(*args) for args in chunk]
+85.9s 35 ^^^^^^^^^
+85.9s 36 File "/usr/local/lib/python3.12/site-packages/torch_xla/_internal/pjrt.py", line 77, in _run_thread_per_device
+85.9s 37 replica_results = list(
+85.9s 38 ^^^^^
+85.9s 39 File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+85.9s 40 yield _result_or_cancel(fs.pop())
+85.9s 41 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+85.9s 42 File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+85.9s 43 return fut.result(timeout)
+85.9s 44 ^^^^^^^^^^^^^^^^^^^
+85.9s 45 File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+85.9s 46 return self.__get_result()
+85.9s 47 ^^^^^^^^^^^^^^^^^^^
+85.9s 48 File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+85.9s 49 raise self._exception
+85.9s 50 File "/usr/local/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+85.9s 51 result = self.fn(*self.args, **self.kwargs)
+85.9s 52 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+85.9s 53 File "/usr/local/lib/python3.12/site-packages/torch_xla/_internal/pjrt.py", line 70, in _thread_fn
+85.9s 54 return fn()
+85.9s 55 ^^^^
+85.9s 56 File "/usr/local/lib/python3.12/site-packages/torch_xla/_internal/pjrt.py", line 185, in __call__
+85.9s 57 self.fn(runtime.global_ordinal(), *self.args, **self.kwargs)
+85.9s 58 File "/kaggle/src/script.py", line 342, in _mp_fn
+85.9s 59 mprint(f"  step {iter_num}/{cfg.smoke_steps} | loss {loss.item()*cfg.grad_accum:.3f} | {time.time()-t0:.1f}s")
+85.9s 60 ^^^^^^^^^^^
+85.9s 61 RuntimeError: XLA:TPU compile permanent error. Ran out of memory in memory space hbm. Used 24.91G of 15.75G hbm. Exceeded hbm capacity by 9.17G.
+85.9s 62 
+85.9s 63 Total hbm usage >= 25.17G:
+85.9s 64 reserved        258.00M
+85.9s 65 program          24.91G
+85.9s 66 arguments            0B
+85.9s 67 
+85.9s 68 Output size 0B; shares 0B with arguments.
+85.9s 69 
+85.9s 70 Program hbm requirement 24.91G:
+85.9s 71 global            16.5K
+85.9s 72 HLO temp         24.91G (100.0% utilization: Unpadded (24.85G) Padded (24.85G), 0.3% fragmentation (64.27M))
+85.9s 73 
+85.9s 74 Largest program allocations in hbm:
+85.9s 75 
+85.9s 76 1. Size: 1.95G
+85.9s 77 Shape: bf16[32768,32000]{0,1:T(8,128)(2,1)}
+85.9s 78 Unpadded size: 1.95G
+85.9s 79 XLA label: fusion.2158.remat2 = fusion(bitcast.3517, p7.13), kind=kOutput, calls=fused_computation.3187.clone.clone
+85.9s 80 Allocation type: HLO temp
+85.9s 81 ==========================
+85.9s 82 
+85.9s 83 2. Size: 1.50G
+85.9s 84 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 85 Unpadded size: 1.50G
+85.9s 86 XLA label: fusion.2153.remat3 = fusion(gte.remat.83, custom-call.33), kind=kOutput, calls=fused_computation.3182.clone.clone.clone
+85.9s 87 Allocation type: HLO temp
+85.9s 88 ==========================
+85.9s 89 
+85.9s 90 3. Size: 1.50G
+85.9s 91 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 92 Unpadded size: 1.50G
+85.9s 93 XLA label: fusion.2146.remat3 = fusion(get-tuple-element.279, custom-call.31), kind=kOutput, calls=fused_computation.3175.clone.clone.clone
+85.9s 94 Allocation type: HLO temp
+85.9s 95 ==========================
+85.9s 96 
+85.9s 97 4. Size: 1.50G
+85.9s 98 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 99 Unpadded size: 1.50G
+85.9s 100 XLA label: fusion.2151.remat3 = fusion(gte.remat.21, custom-call.31), kind=kOutput, calls=fused_computation.3180.clone.clone.clone
+85.9s 101 Allocation type: HLO temp
+85.9s 102 ==========================
+85.9s 103 
+85.9s 104 5. Size: 1.50G
+85.9s 105 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 106 Unpadded size: 1.50G
+85.9s 107 XLA label: fusion.2152.remat3 = fusion(gte.remat.79, custom-call.33), kind=kOutput, calls=fused_computation.3181.clone.clone.clone
+85.9s 108 Allocation type: HLO temp
+85.9s 109 ==========================
+85.9s 110 
+85.9s 111 6. Size: 1.50G
+85.9s 112 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 113 Unpadded size: 1.50G
+85.9s 114 XLA label: fusion.2148.remat3 = fusion(gte.remat.9, custom-call.31), kind=kOutput, calls=fused_computation.3177.clone.clone.clone
+85.9s 115 Allocation type: HLO temp
+85.9s 116 ==========================
+85.9s 117 
+85.9s 118 7. Size: 1.50G
+85.9s 119 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 120 Unpadded size: 1.50G
+85.9s 121 XLA label: fusion.2155.remat2 = fusion(gte.remat.111, custom-call.34), kind=kOutput, calls=fused_computation.3184.clone.clone
+85.9s 122 Allocation type: HLO temp
+85.9s 123 ==========================
+85.9s 124 
+85.9s 125 8. Size: 1.50G
+85.9s 126 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 127 Unpadded size: 1.50G
+85.9s 128 XLA label: fusion.2149.remat3 = fusion(gte.remat.13, custom-call.31), kind=kOutput, calls=fused_computation.3178.clone.clone.clone
+85.9s 129 Allocation type: HLO temp
+85.9s 130 ==========================
+85.9s 131 
+85.9s 132 9. Size: 1.50G
+85.9s 133 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 134 Unpadded size: 1.50G
+85.9s 135 XLA label: fusion.2147.remat3 = fusion(gte.remat.5, custom-call.31), kind=kOutput, calls=fused_computation.3176.clone.clone.clone
+85.9s 136 Allocation type: HLO temp
+85.9s 137 ==========================
+85.9s 138 
+85.9s 139 10. Size: 1.50G
+85.9s 140 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 141 Unpadded size: 1.50G
+85.9s 142 XLA label: fusion.2157.remat2 = fusion(gte.remat.155, custom-call.36), kind=kOutput, calls=fused_computation.3186.clone.clone
+85.9s 143 Allocation type: HLO temp
+85.9s 144 ==========================
+85.9s 145 
+85.9s 146 11. Size: 1.50G
+85.9s 147 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 148 Unpadded size: 1.50G
+85.9s 149 XLA label: fusion.2156.remat2 = fusion(gte.remat.133, custom-call.35), kind=kOutput, calls=fused_computation.3185.clone.clone
+85.9s 150 Allocation type: HLO temp
+85.9s 151 ==========================
+85.9s 152 
+85.9s 153 12. Size: 1.50G
+85.9s 154 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 155 Unpadded size: 1.50G
+85.9s 156 XLA label: fusion.2150.remat3 = fusion(gte.remat.17, custom-call.31), kind=kOutput, calls=fused_computation.3179.clone.clone.clone
+85.9s 157 Allocation type: HLO temp
+85.9s 158 ==========================
+85.9s 159 
+85.9s 160 13. Size: 1.50G
+85.9s 161 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 162 Unpadded size: 1.50G
+85.9s 163 XLA label: fusion.2154.remat2 = fusion(gte.remat.93, custom-call.33), kind=kOutput, calls=fused_computation.3183.clone.clone
+85.9s 164 Allocation type: HLO temp
+85.9s 165 ==========================
+85.9s 166 
+85.9s 167 14. Size: 128.00M
+85.9s 168 Shape: bf16[32,1024,2048]{2,1,0:T(8,128)(2,1)}
+85.9s 169 Unpadded size: 128.00M
+85.9s 170 XLA label: fusion.1132.remat2 = fusion(multiply_convert_fusion.191, custom-call.301), kind=kOutput, calls=fused_computation.1861.clone.clone
+85.9s 171 Allocation type: HLO temp
+85.9s 172 ==========================
+85.9s 173 
+85.9s 174 15. Size: 128.00M
+85.9s 175 Shape: bf16[32,1024,2048]{2,1,0:T(8,128)(2,1)}
+85.9s 176 Unpadded size: 128.00M
+85.9s 177 XLA label: fusion.1114.remat2 = fusion(multiply_convert_fusion.183, custom-call.305), kind=kOutput, calls=fused_computation.1843.clone.clone
+85.9s 178 Allocation type: HLO temp
+85.9s 179 ==========================
+85.9s 180 
+85.9s 181 16. Size: 128.00M
+85.9s 182 Shape: bf16[32,1024,2048]{2,1,0:T(8,128)(2,1)}
+85.9s 183 Unpadded size: 128.00M
+85.9s 184 XLA label: fusion.1137.remat2 = fusion(multiply_convert_fusion.195, p29.84), kind=kOutput, calls=fused_computation.1866.clone.clone
+85.9s 185 Allocation type: HLO temp
+85.9s 186 ==========================
+85.9s 187 
+85.9s 188 17. Size: 128.00M
+85.9s 189 Shape: bf16[32,1024,2048]{2,1,0:T(8,128)(2,1)}
+85.9s 190 Unpadded size: 128.00M
+85.9s 191 XLA label: fusion.1119.remat2 = fusion(multiply_convert_fusion.187, custom-call.381), kind=kOutput, calls=fused_computation.1848.clone.clone
+85.9s 192 Allocation type: HLO temp
+85.9s 193 ==========================
+85.9s 194 
+85.9s 195 18. Size: 128.00M
+85.9s 196 Shape: bf16[32,1024,2048]{2,1,0:T(8,128)(2,1)}
+85.9s 197 Unpadded size: 128.00M
+85.9s 198 XLA label: fusion.1141.remat2 = fusion(multiply_convert_fusion.195, custom-call.299), kind=kOutput, calls=fused_computation.1870.clone.clone
+85.9s 199 Allocation type: HLO temp
+85.9s 200 ==========================
+85.9s 201 
+85.9s 202 19. Size: 128.00M
+85.9s 203 Shape: bf16[32,1024,2048]{2,1,0:T(8,128)(2,1)}
+85.9s 204 Unpadded size: 128.00M
+85.9s 205 XLA label: fusion.1110.remat2 = fusion(multiply_convert_fusion.183, custom-call.383), kind=kOutput, calls=fused_computation.1839.clone.clone
+85.9s 206 Allocation type: HLO temp
+85.9s 207 ==========================
+85.9s 208 
+85.9s 209 20. Size: 128.00M
+85.9s 210 Shape: bf16[32,1024,2048]{2,1,0:T(8,128)(2,1)}
+85.9s 211 Unpadded size: 128.00M
+85.9s 212 XLA label: fusion.1123.remat2 = fusion(multiply_convert_fusion.187, custom-call.303), kind=kOutput, calls=fused_computation.1852.clone.clone
+85.9s 213 Allocation type: HLO temp
+85.9s 214 ==========================
+85.9s 215 
+85.9s 216 
+85.9s 217 """
+85.9s 218 
+85.9s 219 The above exception was the direct cause of the following exception:
+85.9s 220 
+85.9s 221 Traceback (most recent call last):
+85.9s 222 File "/kaggle/src/script.py", line 366, in <module>
+85.9s 223 launch(cfg=cfg, watchdog_s=1500)
+85.9s 224 File "/kaggle/src/script.py", line 360, in launch
+85.9s 225 xmp.spawn(_mp_fn, args=(cfg,), start_method="fork")   # no nprocs = all chips
+85.9s 226 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+85.9s 227 File "/usr/local/lib/python3.12/site-packages/torch_xla/distributed/xla_multiprocessing.py", line 43, in spawn
+85.9s 228 return pjrt.spawn(fn, nprocs, start_method, args)
+85.9s 229 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+85.9s 230 File "/usr/local/lib/python3.12/site-packages/torch_xla/_internal/pjrt.py", line 213, in spawn
+85.9s 231 run_multiprocess(spawn_fn, start_method=start_method)
+85.9s 232 File "/usr/local/lib/python3.12/site-packages/torch_xla/_internal/pjrt.py", line 169, in run_multiprocess
+85.9s 233 replica_results = list(
+85.9s 234 ^^^^^
+85.9s 235 File "/usr/local/lib/python3.12/site-packages/torch_xla/_internal/pjrt.py", line 171, in <genexpr>
+85.9s 236 result.items() for result in process_results))
+85.9s 237 ^^^^^^^^^^^^^^^
+85.9s 238 File "/usr/local/lib/python3.12/concurrent/futures/process.py", line 636, in _chain_from_iterable_of_lists
+85.9s 239 for element in iterable:
+85.9s 240 ^^^^^^^^
+85.9s 241 File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+85.9s 242 yield _result_or_cancel(fs.pop())
+85.9s 243 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+85.9s 244 File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+85.9s 245 return fut.result(timeout)
+85.9s 246 ^^^^^^^^^^^^^^^^^^^
+85.9s 247 File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+85.9s 248 return self.__get_result()
+85.9s 249 ^^^^^^^^^^^^^^^^^^^
+85.9s 250 File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+85.9s 251 raise self._exception
+85.9s 252 RuntimeError: XLA:TPU compile permanent error. Ran out of memory in memory space hbm. Used 24.91G of 15.75G hbm. Exceeded hbm capacity by 9.17G.
+85.9s 253 
+85.9s 254 Total hbm usage >= 25.17G:
+85.9s 255 reserved        258.00M
+85.9s 256 program          24.91G
+85.9s 257 arguments            0B
+85.9s 258 
+85.9s 259 Output size 0B; shares 0B with arguments.
+85.9s 260 
+85.9s 261 Program hbm requirement 24.91G:
+85.9s 262 global            16.5K
+85.9s 263 HLO temp         24.91G (100.0% utilization: Unpadded (24.85G) Padded (24.85G), 0.3% fragmentation (64.27M))
+85.9s 264 
+85.9s 265 Largest program allocations in hbm:
+85.9s 266 
+85.9s 267 1. Size: 1.95G
+85.9s 268 Shape: bf16[32768,32000]{0,1:T(8,128)(2,1)}
+85.9s 269 Unpadded size: 1.95G
+85.9s 270 XLA label: fusion.2158.remat2 = fusion(bitcast.3517, p7.13), kind=kOutput, calls=fused_computation.3187.clone.clone
+85.9s 271 Allocation type: HLO temp
+85.9s 272 ==========================
+85.9s 273 
+85.9s 274 2. Size: 1.50G
+85.9s 275 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 276 Unpadded size: 1.50G
+85.9s 277 XLA label: fusion.2153.remat3 = fusion(gte.remat.83, custom-call.33), kind=kOutput, calls=fused_computation.3182.clone.clone.clone
+85.9s 278 Allocation type: HLO temp
+85.9s 279 ==========================
+85.9s 280 
+85.9s 281 3. Size: 1.50G
+85.9s 282 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 283 Unpadded size: 1.50G
+85.9s 284 XLA label: fusion.2146.remat3 = fusion(get-tuple-element.279, custom-call.31), kind=kOutput, calls=fused_computation.3175.clone.clone.clone
+85.9s 285 Allocation type: HLO temp
+85.9s 286 ==========================
+85.9s 287 
+85.9s 288 4. Size: 1.50G
+85.9s 289 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 290 Unpadded size: 1.50G
+85.9s 291 XLA label: fusion.2151.remat3 = fusion(gte.remat.21, custom-call.31), kind=kOutput, calls=fused_computation.3180.clone.clone.clone
+85.9s 292 Allocation type: HLO temp
+85.9s 293 ==========================
+85.9s 294 
+85.9s 295 5. Size: 1.50G
+85.9s 296 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 297 Unpadded size: 1.50G
+85.9s 298 XLA label: fusion.2152.remat3 = fusion(gte.remat.79, custom-call.33), kind=kOutput, calls=fused_computation.3181.clone.clone.clone
+85.9s 299 Allocation type: HLO temp
+85.9s 300 ==========================
+85.9s 301 
+85.9s 302 6. Size: 1.50G
+85.9s 303 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 304 Unpadded size: 1.50G
+85.9s 305 XLA label: fusion.2148.remat3 = fusion(gte.remat.9, custom-call.31), kind=kOutput, calls=fused_computation.3177.clone.clone.clone
+85.9s 306 Allocation type: HLO temp
+85.9s 307 ==========================
+85.9s 308 
+85.9s 309 7. Size: 1.50G
+85.9s 310 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 311 Unpadded size: 1.50G
+85.9s 312 XLA label: fusion.2155.remat2 = fusion(gte.remat.111, custom-call.34), kind=kOutput, calls=fused_computation.3184.clone.clone
+85.9s 313 Allocation type: HLO temp
+85.9s 314 ==========================
+85.9s 315 
+85.9s 316 8. Size: 1.50G
+85.9s 317 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 318 Unpadded size: 1.50G
+85.9s 319 XLA label: fusion.2149.remat3 = fusion(gte.remat.13, custom-call.31), kind=kOutput, calls=fused_computation.3178.clone.clone.clone
+85.9s 320 Allocation type: HLO temp
+85.9s 321 ==========================
+85.9s 322 
+85.9s 323 9. Size: 1.50G
+85.9s 324 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 325 Unpadded size: 1.50G
+85.9s 326 XLA label: fusion.2147.remat3 = fusion(gte.remat.5, custom-call.31), kind=kOutput, calls=fused_computation.3176.clone.clone.clone
+85.9s 327 Allocation type: HLO temp
+85.9s 328 ==========================
+85.9s 329 
+85.9s 330 10. Size: 1.50G
+85.9s 331 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 332 Unpadded size: 1.50G
+85.9s 333 XLA label: fusion.2157.remat2 = fusion(gte.remat.155, custom-call.36), kind=kOutput, calls=fused_computation.3186.clone.clone
+85.9s 334 Allocation type: HLO temp
+85.9s 335 ==========================
+85.9s 336 
+85.9s 337 11. Size: 1.50G
+85.9s 338 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 339 Unpadded size: 1.50G
+85.9s 340 XLA label: fusion.2156.remat2 = fusion(gte.remat.133, custom-call.35), kind=kOutput, calls=fused_computation.3185.clone.clone
+85.9s 341 Allocation type: HLO temp
+85.9s 342 ==========================
+85.9s 343 
+85.9s 344 12. Size: 1.50G
+85.9s 345 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 346 Unpadded size: 1.50G
+85.9s 347 XLA label: fusion.2150.remat3 = fusion(gte.remat.17, custom-call.31), kind=kOutput, calls=fused_computation.3179.clone.clone.clone
+85.9s 348 Allocation type: HLO temp
+85.9s 349 ==========================
+85.9s 350 
+85.9s 351 13. Size: 1.50G
+85.9s 352 Shape: f32[384,1024,1024]{1,2,0:T(8,128)}
+85.9s 353 Unpadded size: 1.50G
+85.9s 354 XLA label: fusion.2154.remat2 = fusion(gte.remat.93, custom-call.33), kind=kOutput, calls=fused_computation.3183.clone.clone
+85.9s 355 Allocation type: HLO temp
+85.9s 356 ==========================
+85.9s 357 
+85.9s 358 14. Size: 128.00M
+85.9s 359 Shape: bf16[32,1024,2048]{2,1,0:T(8,128)(2,1)}
+85.9s 360 Unpadded size: 128.00M
+85.9s 361 XLA label: fusion.1132.remat2 = fusion(multiply_convert_fusion.191, custom-call.301), kind=kOutput, calls=fused_computation.1861.clone.clone
+85.9s 362 Allocation type: HLO temp
+85.9s 363 ==========================
+85.9s 364 
+85.9s 365 15. Size: 128.00M
+85.9s 366 Shape: bf16[32,1024,2048]{2,1,0:T(8,128)(2,1)}
+85.9s 367 Unpadded size: 128.00M
+85.9s 368 XLA label: fusion.1114.remat2 = fusion(multiply_convert_fusion.183, custom-call.305), kind=kOutput, calls=fused_computation.1843.clone.clone
+85.9s 369 Allocation type: HLO temp
+85.9s 370 ==========================
+85.9s 371 
+85.9s 372 16. Size: 128.00M
+85.9s 373 Shape: bf16[32,1024,2048]{2,1,0:T(8,128)(2,1)}
+85.9s 374 Unpadded size: 128.00M
+85.9s 375 XLA label: fusion.1137.remat2 = fusion(multiply_convert_fusion.195, p29.84), kind=kOutput, calls=fused_computation.1866.clone.clone
+85.9s 376 Allocation type: HLO temp
+85.9s 377 ==========================
+85.9s 378 
+85.9s 379 17. Size: 128.00M
+85.9s 380 Shape: bf16[32,1024,2048]{2,1,0:T(8,128)(2,1)}
+85.9s 381 Unpadded size: 128.00M
+85.9s 382 XLA label: fusion.1119.remat2 = fusion(multiply_convert_fusion.187, custom-call.381), kind=kOutput, calls=fused_computation.1848.clone.clone
+85.9s 383 Allocation type: HLO temp
+85.9s 384 ==========================
+85.9s 385 
+85.9s 386 18. Size: 128.00M
+85.9s 387 Shape: bf16[32,1024,2048]{2,1,0:T(8,128)(2,1)}
+85.9s 388 Unpadded size: 128.00M
+85.9s 389 XLA label: fusion.1141.remat2 = fusion(multiply_convert_fusion.195, custom-call.299), kind=kOutput, calls=fused_computation.1870.clone.clone
+85.9s 390 Allocation type: HLO temp
+85.9s 391 ==========================
+85.9s 392 
+85.9s 393 19. Size: 128.00M
+85.9s 394 Shape: bf16[32,1024,2048]{2,1,0:T(8,128)(2,1)}
+85.9s 395 Unpadded size: 128.00M
+85.9s 396 XLA label: fusion.1110.remat2 = fusion(multiply_convert_fusion.183, custom-call.383), kind=kOutput, calls=fused_computation.1839.clone.clone
+85.9s 397 Allocation type: HLO temp
+85.9s 398 ==========================
+85.9s 399 
+85.9s 400 20. Size: 128.00M
+85.9s 401 Shape: bf16[32,1024,2048]{2,1,0:T(8,128)(2,1)}
+85.9s 402 Unpadded size: 128.00M
+85.9s 403 XLA label: fusion.1123.remat2 = fusion(multiply_convert_fusion.187, custom-call.303), kind=kOutput, calls=fused_computation.1852.clone.clone
+85.9s 404 Allocation type: HLO temp
+85.9s 405 ==========================
+85.9s 406 
+85.9s 407 
+1524.9s 408 [NbConvertApp] Converting notebook __script__.ipynb to html
+1527.4s 409 [NbConvertApp] Writing 360937 bytes to __results__.html

@@ -1,0 +1,15 @@
+{
+  "id": "vermarjun/v3gpt-tpu-nbcheck",
+  "title": "v3gpt-tpu-nbcheck",
+  "code_file": "hwcheck.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": [],
+  "machine_shape": "TpuV5E8"
+}

@@ -1,0 +1,34 @@
+TPU up: device=xla:0 | world=8 | ordinal=0
+data_dir resolved via glob -> /kaggle/input/datasets/vermarjun/v3gpt-sft-v2
+loss-masking ON (train_mask.bin found) -> loss only on response tokens
+train=3,434,948 tok | val=256,291 tok | world=8 | 32,768 tok/step | 312 steps
+params: 98,913,024 total (~99M)  [pre-retie 123,489,024]
+WARM-START from /kaggle/input/datasets/vermarjun/v3gpt-sft-v1-model/ckpt.pt: weights only -> fresh optimizer + LR schedule (iter 0)
+iter      0/312 | train 4.1645 | val 4.1768 | lr 2.50e-06 | 0.2min
+  [save best.pt] wrote in 0.0s
+iter     25/312 | train 3.3624 | val 3.3681 | lr 5.00e-05 | 0.9min
+  [save best.pt] wrote in 0.0s
+iter     50/312 | train 3.0889 | val 3.1212 | lr 4.88e-05 | 1.0min
+  [save best.pt] wrote in 0.0s
+iter     75/312 | train 2.9661 | val 3.0072 | lr 4.62e-05 | 1.1min
+  [save best.pt] wrote in 0.0s
+iter    100/312 | train 2.8681 | val 2.9303 | lr 4.22e-05 | 1.2min
+  [save best.pt] wrote in 0.0s
+iter    125/312 | train 2.8127 | val 2.8921 | lr 3.71e-05 | 1.3min
+  [save best.pt] wrote in 0.0s
+iter    150/312 | train 2.7422 | val 2.8541 | lr 3.14e-05 | 1.5min
+  [save best.pt] wrote in 0.0s
+iter    175/312 | train 2.7114 | val 2.8254 | lr 2.53e-05 | 1.6min
+  [save best.pt] wrote in 0.0s
+iter    200/312 | train 2.6871 | val 2.7981 | lr 1.95e-05 | 1.7min
+  [save best.pt] wrote in 0.0s
+  [save ckpt.pt] wrote in 0.0s
+iter    225/312 | train 2.6613 | val 2.7848 | lr 1.42e-05 | 1.8min
+  [save best.pt] wrote in 0.0s
+iter    250/312 | train 2.6453 | val 2.7814 | lr 9.82e-06 | 1.9min
+  [save best.pt] wrote in 0.0s
+iter    275/312 | train 2.6506 | val 2.7786 | lr 6.76e-06 | 2.4min
+  [save best.pt] wrote in 0.0s
+iter    300/312 | train 2.6224 | val 2.7840 | lr 5.19e-06 | 2.5min
+  [save ckpt.pt] wrote in 0.0s
+DONE at iter 313 | best val 2.7786 | model -> /kaggle/working/out/best.pt

@@ -1,0 +1,5 @@
+{ "id": "vermarjun/v3gpt-gpu-v3-v1cont", "title": "v3gpt-gpu-v3-v1cont", "code_file": "v3gpt_gpu_v3_v1cont_kernel.py",
+  "language": "python", "kernel_type": "script", "is_private": "true",
+  "enable_gpu": "true", "enable_internet": "true", "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["vermarjun/v3gpt-sft-v3", "vermarjun/v3gpt-sft-v1-model"],
+  "competition_sources": [], "kernel_sources": [], "model_sources": [] }

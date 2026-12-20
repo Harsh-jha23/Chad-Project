@@ -1,0 +1,42 @@
+TPU up: device=xla:0 | world=8 | ordinal=0
+data_dir resolved via glob -> /kaggle/input/datasets/vermarjun/v3gpt-sft-v1
+train=5,532,869 tok | val=62,370 tok | world=8 | 32,768 tok/step | 504 steps
+params: 98,913,024 total (~99M)  [pre-retie 123,489,024]
+WARM-START from /kaggle/input/datasets/vermarjun/v3gpt-ckpt/ckpt.pt: weights only -> fresh optimizer + LR schedule (iter 0)
+iter      0/504 | train 5.0086 | val 5.0123 | lr 2.50e-06 | 0.2min
+  [save best.pt] wrote in 0.0s
+iter     25/504 | train 4.1136 | val 4.1276 | lr 5.00e-05 | 0.9min
+  [save best.pt] wrote in 0.0s
+iter     50/504 | train 3.9110 | val 3.9582 | lr 4.96e-05 | 1.0min
+  [save best.pt] wrote in 0.0s
+iter     75/504 | train 3.8311 | val 3.8849 | lr 4.86e-05 | 1.1min
+  [save best.pt] wrote in 0.0s
+iter    100/504 | train 3.8190 | val 3.8377 | lr 4.70e-05 | 1.2min
+  [save best.pt] wrote in 0.0s
+iter    125/504 | train 3.7788 | val 3.8692 | lr 4.50e-05 | 1.3min
+iter    150/504 | train 3.7715 | val 3.8351 | lr 4.25e-05 | 1.4min
+  [save best.pt] wrote in 0.0s
+iter    175/504 | train 3.7451 | val 3.8028 | lr 3.95e-05 | 1.5min
+  [save best.pt] wrote in 0.0s
+iter    200/504 | train 3.7035 | val 3.8013 | lr 3.63e-05 | 1.7min
+  [save best.pt] wrote in 0.0s
+  [save ckpt.pt] wrote in 0.0s
+iter    225/504 | train 3.6898 | val 3.8189 | lr 3.29e-05 | 1.8min
+iter    250/504 | train 3.6552 | val 3.7974 | lr 2.93e-05 | 1.9min
+  [save best.pt] wrote in 0.0s
+iter    275/504 | train 3.6224 | val 3.7874 | lr 2.56e-05 | 2.0min
+  [save best.pt] wrote in 0.0s
+iter    300/504 | train 3.6715 | val 3.8058 | lr 2.20e-05 | 2.1min
+iter    325/504 | train 3.6491 | val 3.7961 | lr 1.86e-05 | 2.5min
+iter    350/504 | train 3.6307 | val 3.7809 | lr 1.53e-05 | 2.6min
+  [save best.pt] wrote in 0.0s
+iter    375/504 | train 3.6543 | val 3.8109 | lr 1.24e-05 | 2.7min
+iter    400/504 | train 3.6395 | val 3.7980 | lr 9.93e-06 | 2.8min
+  [save ckpt.pt] wrote in 0.0s
+iter    425/504 | train 3.6388 | val 3.7933 | lr 7.89e-06 | 2.9min
+iter    450/504 | train 3.6386 | val 3.7769 | lr 6.37e-06 | 3.0min
+  [save best.pt] wrote in 0.0s
+iter    475/504 | train 3.6042 | val 3.7923 | lr 5.40e-06 | 3.1min
+iter    500/504 | train 3.5993 | val 3.8106 | lr 5.01e-06 | 3.2min
+  [save ckpt.pt] wrote in 0.0s
+DONE at iter 505 | best val 3.7769 | model -> /kaggle/working/out/best.pt

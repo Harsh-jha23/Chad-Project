@@ -1,0 +1,20 @@
+{
+  "name": "chad-server",
+  "version": "1.0.0",
+  "description": "Chad backend: analytics logging + admin API",
+  "type": "module",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "dev": "node --watch src/index.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "geoip-lite": "^1.4.10",
+    "mongodb": "^6.8.0",
+    "ua-parser-js": "^1.0.38",
+    "uuid": "^10.0.0"
+  }
+}
